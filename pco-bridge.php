@@ -118,7 +118,8 @@ function pco_item_details($item)
             if (!empty($mc['base'])) $info[] = $mc['base'];
             $d[] = (($m['type'] ?? '') === 'pate' ? 'Pâte : ' : 'Salade : ') . ($m['name'] ?? '') . ($info ? ' (' . implode(', ', $info) . ')' : '');
             foreach (pco_list($mc['options'] ?? []) as $o) $d[] = 'Option : ' . $o;
-            foreach (pco_list($mc['supplements'] ?? []) as $s) $d[] = '+ ' . $s;
+            $mp = ($m['type'] ?? '') === 'pate' ? (($mc['size'] ?? '') === 'XL' ? 1.50 : 1.00) : 1.00;
+            foreach (pco_list($mc['supplements'] ?? []) as $s) $d[] = '+ ' . pco_topping_name($s) . pco_price_tag($mp);
         }
         if (!empty($c['boisson'])) $d[] = 'Boisson : ' . $c['boisson'];
         if (!empty($c['dessert'])) $d[] = 'Dessert : ' . $c['dessert'];
@@ -179,13 +180,18 @@ function pco_item_details($item)
     foreach (pco_list($c['ingredients'] ?? []) as $i) {
         if (in_array($type, ['bun', 'roll'], true)) $d[] = '+ ' . $i;
     }
-    foreach (pco_list($c['added'] ?? $c['addedIngredients'] ?? []) as $a) $d[] = '+ ' . $a;
-    foreach (pco_list($c['supplements'] ?? []) as $s) $d[] = '+ ' . $s;
+    // Salades : 1 € le supplément ; pâtes : 1 € (L) / 1,50 € (XL). Nom lisible + prix, pour que le ticket explique le total
+    $suppPrice = $type === 'salade' ? 1.00 : ($type === 'pate' ? (($c['size'] ?? '') === 'XL' ? 1.50 : 1.00) : null);
+    $suppLabel = function ($k) use ($suppPrice) {
+        return '+ ' . ($suppPrice !== null ? pco_topping_name($k) . pco_price_tag($suppPrice) : $k);
+    };
+    foreach (pco_list($c['added'] ?? $c['addedIngredients'] ?? []) as $a) $d[] = $suppLabel($a);
+    foreach (pco_list($c['supplements'] ?? []) as $s) $d[] = $suppLabel($s);
     $sauces = pco_list($c['sauces'] ?? []);
     if ($sauces) $d[] = 'Sauces : ' . implode(' + ', array_map('ucfirst', $sauces));
     foreach (pco_list($c['options'] ?? []) as $o) {
-        if ($o === 'pain') $d[] = 'Avec pain';
-        elseif ($o === 'vinaigrette-sup') $d[] = 'Vinaigrette sup.';
+        if ($o === 'pain') $d[] = $type === 'salade' ? '+ Pain' . pco_price_tag(0.50) : 'Avec pain';
+        elseif ($o === 'vinaigrette-sup') $d[] = $type === 'salade' ? '+ Vinaigrette supplémentaire' . pco_price_tag(0.50) : 'Vinaigrette sup.';
         else $d[] = 'Option : ' . $o;
     }
     foreach (pco_list($c['removed'] ?? $c['removedIngredients'] ?? []) as $r) $d[] = 'SANS ' . $r;

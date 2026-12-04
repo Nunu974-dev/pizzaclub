@@ -1856,6 +1856,10 @@ function openCustomizeModal(pizzaId) {
     });
     document.getElementById('customizeQty').value = 1;
 
+    // Margherita : pas de suppléments d'ingrédients (section masquée)
+    const addSection = document.getElementById('addIngredientsSection');
+    if (addSection) addSection.style.display = pizza.noSupplements ? 'none' : '';
+
     // Mettre à jour les labels des bases selon la catégorie de pizza
     const tomateLabelSpan = document.querySelector('input[name="base"][value="tomate"]').nextElementSibling;
     const cremeLabelSpan = document.querySelector('input[name="base"][value="creme"]').nextElementSibling;
@@ -3408,11 +3412,11 @@ function openSaladesCustomizeModal(saladeId) {
                 <div style="margin-top: 0; font-weight: 600; color: #333; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-bottom: 10px;">Légumes</div>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="champignons" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Champignons frais <small>(+1.50€)</small></span>
+                    <span>+ Champignons frais <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="grosPiment" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Gros piment 🌶️ <small>(+0.50€)</small></span>
+                    <span>+ Gros piment 🌶️ <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="mais" onchange="updateSaladesCustomizePrice()">
@@ -3428,11 +3432,11 @@ function openSaladesCustomizeModal(saladeId) {
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="poivrons" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Poivrons <small>(+1.50€)</small></span>
+                    <span>+ Poivrons <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="pommesDeTerre" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Pommes de terre <small>(+1.50€)</small></span>
+                    <span>+ Pommes de terre <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="tomates" onchange="updateSaladesCustomizePrice()">
@@ -3442,69 +3446,69 @@ function openSaladesCustomizeModal(saladeId) {
                 <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-bottom: 10px;">Fromages</div>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="chevre" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Chèvre <small>(+2.00€)</small></span>
+                    <span>+ Chèvre <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="fromage" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Fromage <small>(+1.50€)</small></span>
+                    <span>+ Fromage <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="gorgonzola" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Gorgonzola <small>(+2.00€)</small></span>
+                    <span>+ Gorgonzola <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="parmesan" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Parmesan <small>(+2.00€)</small></span>
+                    <span>+ Parmesan <small>(+1.00€)</small></span>
                 </label>
                 
                 <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-bottom: 10px;">Viandes</div>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="boeuf" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Bœuf haché <small>(+2.00€)</small></span>
+                    <span>+ Bœuf haché <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="chorizo" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Chorizo <small>(+2.00€)</small></span>
+                    <span>+ Chorizo <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="jambon" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Jambon <small>(+2.00€)</small></span>
+                    <span>+ Jambon <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="lardons" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Lardons <small>(+2.00€)</small></span>
+                    <span>+ Lardons <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="merguez" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Merguez <small>(+2.00€)</small></span>
+                    <span>+ Merguez <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="poulet" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Poulet <small>(+2.00€)</small></span>
+                    <span>+ Poulet <small>(+1.00€)</small></span>
                 </label>
                 
                 <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-bottom: 10px;">Produits de la mer</div>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="anchois" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Anchois <small>(+2.00€)</small></span>
+                    <span>+ Anchois <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="crevettes" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Crevettes <small>(+3.00€)</small></span>
+                    <span>+ Crevettes <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="saumon" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Saumon fumé <small>(+3.00€)</small></span>
+                    <span>+ Saumon fumé <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="thon" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Thon <small>(+2.50€)</small></span>
+                    <span>+ Thon <small>(+1.00€)</small></span>
                 </label>
                 
                 <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-bottom: 10px;">Autres</div>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="miel" onchange="updateSaladesCustomizePrice()">
-                    <span>+ Miel <small>(+0.50€)</small></span>
+                    <span>+ Miel <small>(+1.00€)</small></span>
                 </label>
                 <label class="ingredient-checkbox">
                     <input type="checkbox" name="saladeSupplement" value="oeuf" onchange="updateSaladesCustomizePrice()">
@@ -3534,6 +3538,9 @@ function openSaladesCustomizeModal(saladeId) {
     openModal(modal);
 }
 
+// Salades : tous les suppléments sont à 1 €
+const SALADE_SUPPLEMENT_PRICE = 1.00;
+
 function updateSaladesCustomizePrice() {
     if (!window.pendingMenuPatesSalade) return;
     
@@ -3557,8 +3564,7 @@ function updateSaladesCustomizePrice() {
     
     // Ajouter le prix des suppléments (utiliser les vrais prix des ingrédients)
     selectedSupplements.forEach(supplement => {
-        const ingredientPrice = EXTRAS.toppings[supplement.value]?.price || 0;
-        price += ingredientPrice;
+        price += SALADE_SUPPLEMENT_PRICE; // salades : 1 € chaque supplément
     });
     
     // Afficher le prix
@@ -3599,8 +3605,7 @@ function confirmSaladesCustomization() {
     
     // Ajouter prix des suppléments
     selectedSupplements.forEach(supplementKey => {
-        const ingredientPrice = EXTRAS.toppings[supplementKey]?.price || 0;
-        price += ingredientPrice;
+        price += SALADE_SUPPLEMENT_PRICE; // salades : 1 € chaque supplément
     });
     
     // Stocker la personnalisation

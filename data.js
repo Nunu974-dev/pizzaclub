@@ -384,6 +384,7 @@ const PIZZAS_DATA = [
     {
         id: 28,
         name: 'Margherita',
+        noSupplements: true, // pas de suppléments d'ingrédients sur la Margherita
         category: 'vegetarienne',
         ingredients: ['Tomate', 'Fromage', 'Olive'],
         price33: 10.90,
@@ -793,8 +794,16 @@ const DESSERTS_DATA = [
     },
     {
         id: 403,
-        name: 'Tiramisu',
-        description: 'Tiramisu maison',
+        name: 'Tiramisu Oreo',
+        description: 'Tiramisu maison à l\'Oreo',
+        price: 4.90,
+        image: 'img/TIRAMISU_CHOCO_SPECULOS.jpg',
+        category: 'desserts'
+    },
+    {
+        id: 405,
+        name: 'Tiramisu Caramel Spéculoos',
+        description: 'Tiramisu maison au caramel spéculoos',
         price: 4.90,
         image: 'img/TIRAMISU_CHOCO_SPECULOS.jpg',
         category: 'desserts'
