@@ -3111,10 +3111,11 @@ function openPatesCustomizeModal(pateId) {
                 ${pate.bases.map(base => {
                     const baseKey = base.toLowerCase().replace(/[éè]/g, 'e').replace(/\s+/g, '');
                     const basePrice = EXTRAS.patesBases[baseKey]?.price || 0;
+                    const baseOut = base !== 'Classique' && isIngredientUnavailable(baseKey);
                     return `
-                        <label class="base-option">
-                            <input type="radio" name="pateBase" value="${baseKey}" ${base === 'Classique' ? 'checked' : ''}>
-                            <span>${base} ${basePrice > 0 ? `(+${basePrice.toFixed(2)}€)` : ''}</span>
+                        <label class="base-option" ${baseOut ? 'style="opacity:0.5;"' : ''}>
+                            <input type="radio" name="pateBase" value="${baseKey}" ${base === 'Classique' ? 'checked' : ''} ${baseOut ? 'disabled' : ''}>
+                            <span>${base} ${basePrice > 0 ? `(+${basePrice.toFixed(2)}€)` : ''} ${baseOut ? '<small>(épuisé)</small>' : ''}</span>
                         </label>
                     `;
                 }).join('')}
@@ -3390,6 +3391,20 @@ function openSaladesCustomizeModal(saladeId) {
             </div>
         </div>
         
+        ${salade.choices ? `
+        <!-- Choix obligatoire (ex. Niçoise : thon OU anchois) -->
+        <div class="customize-section">
+            <h4>${salade.choicesLabel || 'Votre choix'} <small style="color:#c0392b;">(obligatoire)</small></h4>
+            <div class="base-options">
+                ${salade.choices.map(ch => `
+                    <label class="base-option">
+                        <input type="radio" name="saladeChoice" value="${ch}">
+                        <span>${ch}</span>
+                    </label>
+                `).join('')}
+            </div>
+        </div>` : ''}
+
         <!-- Options spéciales salade -->
         <div class="customize-section">
             <h4>Options</h4>
@@ -3585,6 +3600,15 @@ function confirmSaladesCustomization() {
     }
     
     const selectedBase = document.querySelector('input[name="saladeBase"]:checked')?.value || 'saladeverte';
+    // Choix obligatoire (Niçoise : thon ou anchois)
+    let selectedChoice = null;
+    if (salade.choices) {
+        selectedChoice = document.querySelector('input[name="saladeChoice"]:checked')?.value || null;
+        if (!selectedChoice) {
+            showNotification('Choisissez ' + salade.choices.join(' ou ').toLowerCase() + ' pour cette salade', 'error');
+            return;
+        }
+    }
     const selectedSupplements = Array.from(document.querySelectorAll('input[name="saladeSupplement"]:checked'))
         .map(cb => cb.value);
     const selectedOptions = Array.from(document.querySelectorAll('input[name="saladeOption"]:checked'))
@@ -3611,6 +3635,7 @@ function confirmSaladesCustomization() {
     // Stocker la personnalisation
     window.pendingMenuPatesSalade.customization = {
         base: selectedBase,
+        choice: selectedChoice,
         supplements: selectedSupplements,
         options: selectedOptions.map(o => o.type)
     };
@@ -3671,7 +3696,7 @@ function addStandaloneSaladeToCart() {
     const baseLabel = customization.base !== 'saladeverte' ? ` (${customization.base})` : '';
     
     // Construire le texte de notification
-    let notificationText = salade.name + baseLabel;
+    let notificationText = salade.name + baseLabel + (customization.choice ? ` (${customization.choice})` : '');
     
     // Ajouter les options
     if (customization.options && customization.options.length > 0) {
@@ -3698,6 +3723,7 @@ function addStandaloneSaladeToCart() {
         totalPrice: pending.calculatedPrice,
         customization: {
             base: customization.base,
+            choice: customization.choice || null,
             supplements: customization.supplements,
             options: customization.options || []
         }
@@ -3818,6 +3844,7 @@ function confirmMenuPatesSaladeWithBoissonDessert() {
             name: salade.name,
             customization: {
                 base: pending.customization.base !== 'saladeverte' ? pending.customization.base : null,
+                choice: pending.customization.choice || null,
                 supplements: supplements.length > 0 ? supplements : null,
                 options: pending.customization.options?.length > 0 ? pending.customization.options : null
             }

@@ -702,7 +702,9 @@ const SALADES_DATA = [
         price: 8.90,
         image: 'img/Salade copie/SALADE CRUDITE.jpg',
         category: 'salades',
-        bases: ['Salade verte', 'Pâtes']
+        bases: ['Salade verte', 'Pâtes'],
+        choicesLabel: 'Thon ou anchois ?',
+        choices: ['Thon', 'Anchois']
     }
 ];
 

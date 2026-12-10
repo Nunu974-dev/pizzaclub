@@ -117,6 +117,7 @@ function pco_item_details($item)
             if (!empty($mc['size'])) $info[] = $mc['size'] === 'XL' ? 'XL' : 'L';
             if (!empty($mc['base'])) $info[] = $mc['base'];
             $d[] = (($m['type'] ?? '') === 'pate' ? 'Pâte : ' : 'Salade : ') . ($m['name'] ?? '') . ($info ? ' (' . implode(', ', $info) . ')' : '');
+            if (!empty($mc['choice'])) $d[] = 'Choix : ' . $mc['choice'];
             foreach (pco_list($mc['options'] ?? []) as $o) $d[] = 'Option : ' . $o;
             $mp = ($m['type'] ?? '') === 'pate' ? (($mc['size'] ?? '') === 'XL' ? 1.50 : 1.00) : 1.00;
             foreach (pco_list($mc['supplements'] ?? []) as $s) $d[] = '+ ' . pco_topping_name($s) . pco_price_tag($mp);
@@ -170,6 +171,7 @@ function pco_item_details($item)
             $d[] = 'Base : ' . $c['base'];
         }
     }
+    if (!empty($c['choice'])) $d[] = 'Choix : ' . $c['choice'];
     if ($type === 'sandwich' && !empty($c['type'])) {
         $d[] = $c['type'] === 'gratine' ? 'Gratiné (chaud)' : 'Américain (chaud)';
     }
