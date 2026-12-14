@@ -40,24 +40,14 @@
             
             <ul class="nav-menu" id="navMenu">
                 <li class="nav-item"><a href="index.html#home" class="nav-link">Accueil</a></li>
-                <li class="nav-item"><a href="index.html#menu" class="nav-link">Pizzas</a></li>
-                <li class="nav-item"><a href="index.html#pates" class="nav-link">Pâtes</a></li>
-                <li class="nav-item"><a href="index.html#salades" class="nav-link">Salades</a></li>
-                <li class="nav-item"><a href="index.html#buns" class="nav-link">Buns</a></li>
-                <li class="nav-item"><a href="index.html#rolls" class="nav-link">Rolls</a></li>
-                <li class="nav-item"><a href="index.html#desserts" class="nav-link">Desserts</a></li>
-                <li class="nav-item"><a href="index.html#sandwichs" class="nav-link">Sandwichs</a></li>
-                <li class="nav-item"><a href="index.html#boissons" class="nav-link">Boissons</a></li>
-                <li class="nav-item"><a href="index.html#formules" class="nav-link">Formules</a></li>
+                <li class="nav-item"><a href="index.html#histoire" class="nav-link">Notre histoire</a></li>
+                <li class="nav-item"><a href="index.html#specialites" class="nav-link">Spécialités</a></li>
                 <li class="nav-item"><a href="livraison.html" class="nav-link">Livraison</a></li>
                 <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
             </ul>
             
             <div class="nav-actions">
-                <button class="btn-cart" id="btnCart" onclick="window.location.href='index.html'">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span class="cart-count" id="cartCount">0</span>
-                </button>
+                <a href="/commander" class="btn btn-primary" style="padding:.5rem 1.1rem;border-radius:50px;font-weight:700;color:#fff;background:#E3000F"><i class="fas fa-pizza-slice"></i> Commander</a>
                 <button class="nav-toggle" id="navToggle">
                     <i class="fas fa-bars"></i>
                 </button>
@@ -296,8 +286,8 @@
                 <!-- Commande en ligne -->
                 <div style="background: linear-gradient(135deg, var(--primary-color), #c62828); padding: 2rem; border-radius: 8px; margin-bottom: 1.5rem; text-align: center;">
                     <p style="color: white; margin-bottom: 1rem; font-weight: 600; font-size: 1.1rem;">🍕 Commandez directement en ligne !</p>
-                    <a href="index.html#menu" class="btn" style="background: white; color: var(--primary-color); padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; display: inline-block; font-weight: 700; font-size: 1.1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
-                        <i class="fas fa-pizza-slice"></i> Commander en ligne
+                    <a href="/commander" class="btn" style="background: white; color: var(--primary-color); padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; display: inline-block; font-weight: 700; font-size: 1.1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+                        <i class="fas fa-pizza-slice"></i> Commander sur la borne
                     </a>
                 </div>
 
@@ -366,8 +356,8 @@
                 <div class="footer-section">
                     <h4>Liens Rapides</h4>
                     <ul>
-                        <li><a href="index.html#menu">Menu</a></li>
-                        <li><a href="index.html#formules">Formules</a></li>
+                        <li><a href="/commander">Commander</a></li>
+                        <li><a href="img/carte-pizza-club-2026.pdf" target="_blank" rel="noopener">Carte PDF</a></li>
                         <li><a href="livraison.html">Livraison</a></li>
                         <li><a href="index.html#contact">Contact</a></li>
                     </ul>

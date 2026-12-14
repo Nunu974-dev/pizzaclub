@@ -1,20 +1,17 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pizza Club Saint-Pierre Réunion — Pizzas, Pâtes, Livraison &amp; À emporter</title>
-    <meta name="description" content="Pizza Club à Saint-Pierre, La Réunion (974). Commandez vos pizzas artisanales, pâtes, salades, buns et rolls en livraison à domicile ou à emporter. 43 Rue du Four à Chaux — 02 62 66 82 30.">
-    <link rel="canonical" href="https://www.pizzaclub.re/">
-    <!-- Open Graph -->
-    <meta property="og:type" content="restaurant">
-    <meta property="og:title" content="Pizza Club Saint-Pierre — Livraison &amp; À emporter, La Réunion">
-    <meta property="og:description" content="Pizzas artisanales, pâtes, salades, buns et rolls livrés à domicile ou à emporter. Saint-Pierre, La Réunion.">
-    <meta property="og:url" content="https://www.pizzaclub.re/">
-    <meta property="og:image" content="https://www.pizzaclub.re/img/Logonoir.png">
-    <meta property="og:locale" content="fr_FR">
-    
-    <!-- JSON-LD : Données structurées SEO -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizza Club Saint-Pierre — Pizzeria artisanale depuis 7 ans à La Réunion</title>
+<meta name="description" content="Pizza Club à Saint-Pierre (974) : 7 ans de pizzas artisanales, pâtes, salades, buns et rolls, un accueil chaleureux et la livraison offerte. 43 Rue du Four à Chaux — 02 62 66 82 30.">
+<link rel="canonical" href="https://www.pizzaclub.re/">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Pizza Club Saint-Pierre — 7 ans de pizzas artisanales à La Réunion">
+<meta property="og:description" content="Pizzas artisanales, pâtes, salades, buns et rolls. Un accueil chaleureux, la livraison offerte. Saint-Pierre, La Réunion.">
+<meta property="og:url" content="https://www.pizzaclub.re/">
+<meta property="og:image" content="https://www.pizzaclub.re/img/Logonoir.png">
+<meta property="og:locale" content="fr_FR">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -30,7 +27,7 @@
           "logo": "https://www.pizzaclub.re/img/Logonoir.png",
           "priceRange": "€€",
           "servesCuisine": ["Pizza", "Pâtes", "Salades", "Buns", "Rolls"],
-          "hasMenu": "https://www.pizzaclub.re/#menu",
+          "hasMenu": "https://www.pizzaclub.re/img/carte-pizza-club-2026.pdf",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "43 Rue du Four à Chaux",
@@ -61,7 +58,7 @@
           "@id": "https://www.pizzaclub.re/#website",
           "url": "https://www.pizzaclub.re/",
           "name": "Pizza Club",
-          "description": "Pizzas artisanales, pâtes, salades, buns et rolls — livraison et à emporter à Saint-Pierre, La Réunion",
+          "description": "Pizzeria artisanale à Saint-Pierre, La Réunion depuis 7 ans — pizzas, pâtes, salades, buns et rolls, livraison et à emporter",
           "inLanguage": "fr-FR",
           "publisher": {"@id": "https://www.pizzaclub.re/#restaurant"}
         },
@@ -72,16 +69,16 @@
             {
               "@type": "SiteNavigationElement",
               "position": 1,
-              "name": "Commander en ligne",
-              "description": "Passez votre commande de pizzas en livraison ou à emporter",
-              "url": "https://www.pizzaclub.re/#commander"
+              "name": "Commander",
+              "description": "Borne de commande en ligne : livraison ou à emporter",
+              "url": "https://www.pizzaclub.re/commander"
             },
             {
               "@type": "SiteNavigationElement",
               "position": 2,
-              "name": "Notre Menu",
+              "name": "Nos spécialités",
               "description": "Pizzas, pâtes, salades, buns et rolls",
-              "url": "https://www.pizzaclub.re/#menu"
+              "url": "https://www.pizzaclub.re/#specialites"
             },
             {
               "@type": "SiteNavigationElement",
@@ -105,78 +102,35 @@
 
     <meta name="color-scheme" content="light">
 
-    <!-- Favicon adaptatif (mode clair/sombre) -->
-    <link rel="icon" type="image/png" href="img/favicon.ico" media="(prefers-color-scheme: light)">
-    <link rel="icon" type="image/png" href="img/favicon blan.ico" media="(prefers-color-scheme: dark)">
-    <link rel="icon" type="image/png" href="img/favicon.ico">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome pour les icônes -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css?v=20260415">
-    <!-- Fix critique mobile : nav-menu margin-left reset -->
-    <style>
-        @media (max-width: 768px) {
-            .nav-menu {
-                margin-left: 0 !important;
-            }
-        }
-    </style>
-    
-    <!-- Script critique : forcer scroll en haut IMMÉDIATEMENT -->
-    <script>
-        // Exécuté immédiatement, avant même le chargement du DOM
-        if ('scrollRestoration' in history) {
-            history.scrollRestoration = 'manual';
-        }
-        // Force le scroll en haut dès maintenant
-        window.scrollTo(0, 0);
-        // Et le forcer à nouveau après un court instant
-        setTimeout(() => window.scrollTo(0, 0), 0);
-    </script>
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="img/favicon.ico" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="img/favicon blan.ico" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="img/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="vitrine.css?v=20261214">
 </head>
 <body>
-    <!-- HEADER / NAVBAR -->
-    <header class="header" id="header">
-        <nav class="navbar container">
-            <a href="#home" class="nav-logo" style="cursor: pointer; text-decoration: none;">
-                <img src="img/Logonoir.png" alt="Pizza Club Logo" class="logo" id="mainLogo">
-            </a>
-            
-            <ul class="nav-menu" id="navMenu">
-                <li class="nav-item"><a href="#home" class="nav-link">Accueil</a></li>
-                <li class="nav-item"><a href="#menu" class="nav-link">Pizzas</a></li>
-                <li class="nav-item"><a href="#pates" class="nav-link">Pâtes</a></li>
-                <li class="nav-item"><a href="#salades" class="nav-link">Salades</a></li>
-                <li class="nav-item"><a href="#buns" class="nav-link">Buns</a></li>
-                <li class="nav-item"><a href="#rolls" class="nav-link">Rolls</a></li>
-                <li class="nav-item"><a href="#desserts" class="nav-link">Desserts</a></li>
-                <li class="nav-item"><a href="#sandwichs" class="nav-link">Sandwichs</a></li>
-                <li class="nav-item"><a href="#boissons" class="nav-link">Boissons</a></li>
-                <li class="nav-item"><a href="#formules" class="nav-link">Formules</a></li>
-                <li class="nav-item"><a href="livraison.html" class="nav-link">Livraison</a></li>
-                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            
-            <div class="nav-actions">
-                <button class="btn-cart" id="btnCart">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span class="cart-count" id="cartCount">0</span>
-                </button>
-                <button class="nav-toggle" id="navToggle">
-                    <i class="fas fa-bars"></i>
-                </button>
-            </div>
-        </nav>
-    </header>
 
-    <!-- POPUP DERNIÈRES ACTUS FACEBOOK -->
+<header class="top">
+ <div class="wrap">
+  <a href="#home"><img src="img/Logonoir.png" alt="Pizza Club" class="logo"></a>
+  <nav class="menu" id="menu">
+   <a href="#histoire">Notre histoire</a>
+   <a href="#savoir-faire">Savoir-faire</a>
+   <a href="#specialites">Spécialités</a>
+   <a href="#accueil">Accueil</a>
+   <a href="livraison.html">Livraison</a>
+   <a href="#contact">Contact</a>
+   <a href="/commander" class="btn btn-red"><i class="fas fa-pizza-slice"></i> Commander</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+ </div>
+</header>
+
+<!-- POPUP DERNIÈRES ACTUS FACEBOOK -->
     <div id="fbNewsPopupOverlay" aria-hidden="true" role="dialog" aria-label="Dernières actualités Facebook" style="
         display:none; position:fixed; inset:0; z-index:99999;
         background:rgba(0,0,0,0.6); backdrop-filter:blur(5px);
@@ -262,2212 +216,206 @@
         })();
     </script>
 
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
-        <div class="hero-overlay"></div>
-        <div class="hero-content container">
-            <h1 class="hero-title">
-                Commandez vos pizzas en <span class="highlight">livraison</span> ou <span class="highlight">à emporter</span> 🍕
-            </h1>
-            <p class="hero-subtitle">
-                Des pizzas artisanales préparées avec passion !
-            </p>
-            <div class="hero-actions">
-                <a href="#menu" class="btn btn-primary">Commander maintenant</a>
-                <a href="#formules" class="btn btn-secondary">Voir nos formules</a>
-            </div>
+<section class="hero" id="home">
+ <div class="wrap">
+  <div class="badge7"><i class="fas fa-award"></i> 7 ans d'ouverture à Saint-Pierre</div>
+  <h1>La pizza <em>artisanale</em><br>qui régale Saint-Pierre depuis 7&nbsp;ans</h1>
+  <p class="lead">Des pâtes fraîches, des produits choisis avec soin et une équipe qui vous accueille comme à la maison. Bienvenue chez Pizza Club&nbsp;!</p>
+  <div class="cta">
+   <a href="/commander" class="btn btn-red btn-lg"><i class="fas fa-pizza-slice"></i> Commander maintenant</a>
+   <a href="#specialites" class="btn btn-ghost btn-lg">Découvrir nos spécialités</a>
+  </div>
+  <div class="hero-points">
+   <span><i class="fas fa-motorcycle"></i>Livraison offerte</span>
+   <span><i class="fas fa-fire"></i>Pizzas artisanales</span>
+   <span><i class="fas fa-leaf"></i>Produits frais</span>
+   <span><i class="fas fa-heart"></i>Accueil chaleureux</span>
+  </div>
+ </div>
+</section>
 
-            <div class="hero-features">
-                <div class="feature-item">
-                    <i class="fas fa-clock"></i>
-                    <span>Livraison offerte</span>
-                </div>
-                <div class="feature-item">
-                    <i class="fas fa-fire"></i>
-                    <span>Artisanales</span>
-                </div>
-                <div class="feature-item">
-                    <i class="fas fa-leaf"></i>
-                    <span>Produits frais</span>
-                </div>
-            </div>
-        </div>
-    </section>
+<div class="stats">
+ <div class="wrap">
+  <div><b>7 ans</b><span>de passion à Saint-Pierre</span></div>
+  <div><b>40+</b><span>pizzas à la carte</span></div>
+  <div><b>5</b><span>univers : pizzas, pâtes, salades, buns &amp; rolls</span></div>
+  <div><b>0&nbsp;€</b><span>de frais de livraison</span></div>
+ </div>
+</div>
 
+<section id="histoire">
+ <div class="wrap story">
+  <img src="img/vitrine/anniversaire.jpg" alt="Anniversaire Pizza Club" loading="lazy">
+  <div>
+   <span class="eyebrow" style="text-align:left">Notre histoire</span>
+   <h2>7 ans de pizzas, de rires et de clients devenus des amis</h2>
+   <p>Pizza Club est né à Saint-Pierre avec une idée simple&nbsp;: proposer de vraies pizzas artisanales, généreuses, préparées à la commande, à un prix honnête.</p>
+   <p>Sept ans plus tard, la recette n'a pas changé&nbsp;: on travaille nos pâtes, on choisit nos produits, et on prend toujours le temps de dire bonjour. Merci à toutes les familles, étudiants, collègues et habitués qui nous font confiance semaine après semaine.</p>
+   <p class="sign">— L'équipe Pizza Club</p>
+  </div>
+ </div>
+</section>
 
-    <!-- Navigation Catégories Principales (GLOBAL - en dehors des sections) -->
-    <div class="main-categories">
-        <button class="category-btn active" data-category="pizzas">
-            <i class="fas fa-pizza-slice"></i>
-            <span>Pizzas</span>
-        </button>
-        <button class="category-btn" data-category="pates">
-            <i class="fas fa-utensils"></i>
-            <span>Pâtes</span>
-        </button>
-        <button class="category-btn" data-category="salades">
-            <i class="fas fa-leaf"></i>
-            <span>Salades</span>
-        </button>
-        <button class="category-btn" data-category="buns">
-            <i class="fas fa-hamburger"></i>
-            <span>Buns</span>
-        </button>
-        <button class="category-btn" data-category="rolls">
-            <i class="fas fa-bread-slice"></i>
-            <span>Rolls</span>
-        </button>
-        <button class="category-btn" data-category="desserts">
-            <i class="fas fa-ice-cream"></i>
-            <span>Desserts</span>
-        </button>
-        <button class="category-btn" data-category="sandwichs">
-            <i class="fas fa-bread-slice"></i>
-            <span>Sandwichs</span>
-        </button>
-        <button class="category-btn" data-category="boissons">
-            <i class="fas fa-glass-whiskey"></i>
-            <span>Boissons</span>
-        </button>
+<section class="cream" id="savoir-faire">
+ <div class="wrap">
+  <span class="eyebrow">Notre savoir-faire</span>
+  <h2 class="title">Du fait maison, jusque dans le détail</h2>
+  <p class="sub">Chaque commande est préparée avec le même soin, que vous mangiez sur place, à emporter ou chez vous.</p>
+  <div class="cards">
+   <div class="card"><div class="ic"><i class="fas fa-fire-burner"></i></div><h3>Pâte travaillée</h3><p>Une pâte préparée avec soin, étalée et garnie à la commande pour une pizza croustillante et moelleuse.</p></div>
+   <div class="card"><div class="ic"><i class="fas fa-leaf"></i></div><h3>Produits frais</h3><p>Des ingrédients sélectionnés, des garnitures généreuses et des recettes qui ont fait leurs preuves.</p></div>
+   <div class="card"><div class="ic"><i class="fas fa-utensils"></i></div><h3>Large choix</h3><p>Plus de 40 pizzas, des pâtes, des salades, des buns, des rolls, des desserts&nbsp;: il y en a pour tous les goûts.</p></div>
+   <div class="card"><div class="ic"><i class="fas fa-wand-magic-sparkles"></i></div><h3>À votre façon</h3><p>Une envie particulière&nbsp;? Composez votre pizza, ajoutez vos suppléments, on s'adapte.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="specialites">
+ <div class="wrap">
+  <span class="eyebrow">Nos spécialités</span>
+  <h2 class="title">Un avant-goût de notre carte</h2>
+  <p class="sub">Pizzas, pâtes, buns, rolls… Retrouvez toute la carte en PDF ou commandez directement en ligne.</p>
+  <div class="gallery">
+   <div class="tile"><img src="img/vitrine/Margherita.jpg" alt="Pizza Margherita" loading="lazy"><span>La Margherita</span></div>
+   <div class="tile"><img src="img/vitrine/Reine.jpg" alt="Pizza Reine" loading="lazy"><span>La Reine</span></div>
+   <div class="tile"><img src="img/vitrine/4_fromage.jpg" alt="Pizza 4 fromages" loading="lazy"><span>Les 4 fromages</span></div>
+   <div class="tile"><img src="img/vitrine/Pizza_Club.jpg" alt="Pizza Club" loading="lazy"><span>La Pizza Club</span></div>
+   <div class="tile"><img src="img/vitrine/PATE_SAUMON.jpg" alt="Pâtes au saumon" loading="lazy"><span>Nos pâtes</span></div>
+   <div class="tile"><img src="img/vitrine/PATE_BOLOGNAISE.jpg" alt="Pâtes bolognaise" loading="lazy"><span>Bolognaise maison</span></div>
+   <div class="tile"><img src="img/vitrine/AR5A9035.jpg" alt="Bun" loading="lazy"><span>Nos buns</span></div>
+   <div class="tile"><img src="img/vitrine/AR5A9052.jpg" alt="Roll" loading="lazy"><span>Nos rolls</span></div>
+  </div>
+  <div class="center">
+   <a href="img/carte-pizza-club-2026.pdf" target="_blank" rel="noopener" class="btn btn-ghost" style="border-color:var(--red);color:var(--red)"><i class="fas fa-file-pdf"></i> Voir la carte complète (PDF)</a>
+  </div>
+ </div>
+</section>
+
+<section class="welcome" id="accueil">
+ <div class="wrap">
+  <span class="eyebrow" style="color:var(--gold)">Notre accueil</span>
+  <h2 class="title">Ici, on vous reçoit comme à la maison</h2>
+  <p class="sub">Au-delà de la pizza, c'est l'ambiance Pizza Club que nos clients aiment retrouver.</p>
+  <div class="cards">
+   <div class="card"><div class="ic"><i class="fas fa-face-smile"></i></div><h3>Le sourire d'abord</h3><p>Une équipe disponible et souriante, au comptoir comme au téléphone.</p></div>
+   <div class="card"><div class="ic"><i class="fas fa-bolt"></i></div><h3>Rapide et soigné</h3><p>Des commandes préparées avec rigueur, prêtes à l'heure annoncée.</p></div>
+   <div class="card"><div class="ic"><i class="fas fa-people-group"></i></div><h3>Pour tous</h3><p>En famille, entre amis ou au bureau&nbsp;: menus enfants, formules midi, promos du soir.</p></div>
+   <div class="card"><div class="ic"><i class="fas fa-hand-holding-heart"></i></div><h3>À l'écoute</h3><p>Un souci, une envie, une question&nbsp;? On est là, au 02 62 66 82 30.</p></div>
+  </div>
+  <p class="quote">« Une pizza, c'est bon. Une pizza partagée avec le sourire, c'est mieux. »</p>
+ </div>
+</section>
+
+<section class="deliv" id="livraison">
+ <div class="wrap">
+  <div class="panel">
+   <div class="head">
+    <div class="ic"><i class="fas fa-motorcycle"></i></div>
+    <div>
+     <h2>Livraison à domicile à Saint-Pierre</h2>
+     <span class="free">🆓 Livraison GRATUITE · minimum de commande 10&nbsp;€</span>
     </div>
-
-    <!-- MENU PIZZAS -->
-    <section class="menu-section" id="menu">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Notre Carte</h2>
-                <p class="section-subtitle">Découvrez tous nos produits</p>
-            </div>
-
-            <!-- Filtres Pizzas (visible uniquement quand Pizzas est sélectionné) -->
-            <div class="menu-filters" id="pizzaFilters">
-                <button class="filter-btn active" data-filter="all">Toutes</button>
-                <button class="filter-btn" data-filter="creme">Crème</button>
-                <button class="filter-btn" data-filter="poulet">Poulet</button>
-                <button class="filter-btn" data-filter="boeuf">Bœuf</button>
-                <button class="filter-btn" data-filter="porc">Porc</button>
-                <button class="filter-btn" data-filter="enfant">👶 Enfant</button>
-                <button class="filter-btn" data-filter="vegetarienne">Végétarienne</button>
-                <button class="filter-btn" data-filter="mer">Mer</button>
-                <button class="filter-btn" data-filter="speciales">🧩 À composer</button>
-            </div>
-
-            <div class="menu-grid" id="menuGrid">
-                <!-- Les pizzas seront générées dynamiquement par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- PÂTES -->
-    <section class="menu-section" id="pates">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title"><i class="fas fa-utensils"></i> Nos Pâtes</h2>
-                <p class="section-subtitle">Pâtes fraîches préparées maison</p>
-            </div>
-            <div class="menu-grid" id="patesGrid">
-                <!-- Les pâtes seront générées dynamiquement par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- SALADES -->
-    <section class="menu-section" id="salades">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title"><i class="fas fa-leaf"></i> Nos Salades</h2>
-                <p class="section-subtitle">Salades fraîches et généreuses</p>
-            </div>
-            <div class="menu-grid" id="saladesGrid">
-                <!-- Les salades seront générées dynamiquement par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- BUNS CLUB -->
-    <section class="menu-section" id="buns">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title"><i class="fas fa-hamburger"></i> Buns Club</h2>
-                <p class="section-subtitle">Nos sandwichs gourmands</p>
-            </div>
-            <div class="menu-grid" id="bunsGrid">
-                <!-- Les buns seront générés dynamiquement par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- ROLLS -->
-    <section class="menu-section" id="rolls">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title"><i class="fas fa-bread-slice"></i> Rolls</h2>
-                <p class="section-subtitle">Nos rolls frais et savoureux</p>
-            </div>
-            <div class="menu-grid" id="rollsGrid">
-                <!-- Les rolls seront générés dynamiquement par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- DESSERTS -->
-    <section class="menu-section" id="desserts">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title"><i class="fas fa-ice-cream"></i> Desserts</h2>
-                <p class="section-subtitle">Pour finir en douceur</p>
-            </div>
-            <div class="menu-grid" id="dessertsGrid">
-                <!-- Les desserts seront générés dynamiquement par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- SANDWICHS -->
-    <section class="menu-section" id="sandwichs">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title"><i class="fas fa-bread-slice"></i> Nos Sandwichs</h2>
-                <p class="section-subtitle">Américain & Gratiné, à personnaliser</p>
-            </div>
-            <div style="text-align:center;margin-bottom:20px;">
-                <img src="img/Carte Sandwich.png" alt="Carte sandwichs" style="max-width:100%;max-height:400px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.15);">
-            </div>
-            <div class="menu-grid" id="sandwichsGrid">
-                <!-- Généré dynamiquement par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- BOISSONS -->
-    <section class="menu-section" id="boissons">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title"><i class="fas fa-glass-whiskey"></i> Boissons</h2>
-                <p class="section-subtitle">Boissons fraîches</p>
-            </div>
-            <div class="menu-grid" id="boissonsGrid">
-                <!-- Généré dynamiquement par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- FORMULES MENU -->
-    <section class="formules-section" id="formules">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Nos Formules</h2>
-                <p class="section-subtitle">Des menus complets pour tous les appétits</p>
-            </div>
-
-            <div class="formules-grid">
-                <!-- Formule Midi -->
-                <div class="formule-card">
-                    <div class="formule-badge">MIDI</div>
-                    <div class="formule-icon">
-                        <i class="fas fa-sun"></i>
-                    </div>
-                    <h3 class="formule-title">Formule Midi</h3>
-                    <p class="formule-description">Pizza 26cm + Boisson offerte</p>
-                    <div class="formule-price">
-                        <span class="price-amount">10.90€</span>
-                    </div>
-                    <ul class="formule-details">
-                        <li><i class="fas fa-check"></i> Pizza 26cm au choix*</li>
-                        <li><i class="fas fa-check"></i> Boisson 33cl offerte</li>
-                        <li><i class="fas fa-info-circle"></i> *Sauf Burger, Américaine (+1€)</li>
-                        <li><i class="fas fa-clock"></i> Disponible de 11h à 14h</li>
-                    </ul>
-                    <button class="btn btn-primary" id="formuleMidiBtn" onclick="addFormuleToCart('midi')">
-                        <i class="fas fa-shopping-cart"></i> Ajouter au panier
-                    </button>
-                </div>
-
-                <!-- Menu Pâtes/Salade -->
-                <div class="formule-card">
-                    <div class="formule-icon">
-                        <i class="fas fa-utensils"></i>
-                    </div>
-                    <h3 class="formule-title">Menu Pâtes/Salade</h3>
-                    <p class="formule-description">Pâte ou Salade + Dessert + Boisson</p>
-                    <div class="formule-price">
-                        <span class="price-amount">12.80€</span>
-                        <span class="price-variant">ou 15.80€ (XL)</span>
-                    </div>
-                    <ul class="formule-details">
-                        <li><i class="fas fa-check"></i> 1 Pâte (L) ou Salade</li>
-                        <li><i class="fas fa-check"></i> 1 Dessert au choix</li>
-                        <li><i class="fas fa-check"></i> Boisson 33cl offerte</li>
-                        <li><i class="fas fa-info-circle"></i> +3€ pour pâtes XL</li>
-                        <li><i class="fas fa-info-circle"></i> Base Farci/Gnocchi : +1.50€ L / +2€ XL</li>
-                    </ul>
-                    <button class="btn btn-primary" onclick="addFormuleToCart('patesSalade')">
-                        <i class="fas fa-shopping-cart"></i> Ajouter au panier
-                    </button>
-                </div>
-
-                <!-- Promo 2 Pizzas -->
-                <div class="formule-card featured">
-                    <div class="formule-badge">PROMO SOIR</div>
-                    <div class="formule-icon">
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <h3 class="formule-title">Promo 2 Pizzas</h3>
-                    <p class="formule-description">Achetez 2 pizzas, recevez un cadeau !</p>
-                    <div class="formule-price">
-                        <span class="price-amount">OFFRE DU SOIR</span>
-                    </div>
-                    <ul class="formule-details">
-                        <li><i class="fas fa-check"></i> Valable tous les soirs</li>
-                        <li><i class="fas fa-check"></i> Ajoutez 2 pizzas au panier</li>
-                        <li><i class="fas fa-gift"></i> 1 Margherita offerte</li>
-                        <li><i class="fas fa-gift"></i> OU 2 Boissons 33cl offertes</li>
-                    </ul>
-                    <div class="promo-info" style="text-align: center; color: #FF0000; font-weight: bold; margin-top: 10px;">
-                        <i class="fas fa-magic"></i> Offre ajoutée automatiquement
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SECTION CONTACT ET LOCALISATION -->
-    <section id="contact" style="padding: 4rem 0; background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);">
-        <div class="container">
-            <h2 class="section-title" style="text-align: center; color: var(--primary-color); margin-bottom: 3rem; font-size: 2.5rem;">
-                <i class="fas fa-map-marker-alt"></i> Nous Vous Attendons !
-            </h2>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
-                <!-- Carte d'information Adresse -->
-                <div style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center;">
-                    <div style="background: linear-gradient(135deg, var(--primary-color), #c62828); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
-                        <i class="fas fa-map-marker-alt" style="font-size: 2rem; color: white;"></i>
-                    </div>
-                    <h3 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;">Adresse</h3>
-                    <p style="color: #555; line-height: 1.8; margin: 0;">
-                        <strong>43 Rue du Four à Chaux</strong><br>
-                        97410 St Pierre<br>
-                        La Réunion
-                    </p>
-                    <a href="https://www.google.com/maps/search/?api=1&query=43+Rue+du+Four+à+Chaux+97410+St+Pierre+Réunion" 
-                       target="_blank" 
-                       class="btn" 
-                       style="margin-top: 1.5rem; display: inline-block; background: var(--primary-color); color: white; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 600;">
-                        <i class="fas fa-directions"></i> Itinéraire
-                    </a>
-                </div>
-
-                <!-- Carte d'information Contact -->
-                <div style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center;">
-                    <div style="background: linear-gradient(135deg, #ff9800, #f57c00); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
-                        <i class="fas fa-phone-alt" style="font-size: 2rem; color: white;"></i>
-                    </div>
-                    <h3 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;">Contact</h3>
-                    <p style="color: #555; line-height: 1.8;">
-                        <a href="tel:0262668230" style="color: #555; text-decoration: none; display: block; margin-bottom: 0.5rem;">
-                            <strong>📞 02 62 66 82 30</strong>
-                        </a>
-                        <a href="mailto:contact@pizzaclub.re" style="color: #555; text-decoration: none; display: block;">
-                            <strong>📧 contact@pizzaclub.re</strong>
-                        </a>
-                    </p>
-                </div>
-
-                <!-- Carte d'information Horaires -->
-                <div style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center;">
-                    <div style="background: linear-gradient(135deg, #4caf50, #388e3c); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
-                        <i class="fas fa-clock" style="font-size: 2rem; color: white;"></i>
-                    </div>
-                    <h3 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.5rem;">Horaires</h3>
-                    <div style="color: #555; line-height: 1.8; text-align: left;">
-                        <p style="margin: 0.5rem 0;"><strong>Mardi – Jeudi</strong><br>11H00 - 14H00 • 18H00 - 21H00</p>
-                        <p style="margin: 0.5rem 0;"><strong>Vendredi et Samedi</strong><br>11H00 - 14H00 • 18H00 - 22H00</p>
-                        <p style="margin: 0.5rem 0;"><strong>Dimanche</strong><br>18H00 - 21H00</p>
-                        <p style="margin: 0.5rem 0; color: #f44336;"><strong>Lundi : Fermé</strong></p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Carte Google Maps -->
-            <div style="background: white; border-radius: 12px; padding: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); overflow: hidden;">
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3748.8!2d55.478!3d-21.338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2184556!2s43+Rue+du+Four+%C3%A0+Chaux%2C+97410+Saint-Pierre%2C+La+R%C3%A9union!5e0!3m2!1sfr!2sfr!4v1234567890" 
-                    width="100%" 
-                    height="450" 
-                    style="border:0; border-radius: 8px;" 
-                    allowfullscreen="" 
-                    loading="lazy" 
-                    referrerpolicy="no-referrer-when-downgrade">
-                </iframe>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>PIZZA CLUB</h3>
-                    <p>Des pizzas artisanales depuis 2020</p>
-                    <p style="margin-top: 1rem;">
-                        📍 43 Rue du Four à Chaux<br>
-                        97410 St Pierre, La Réunion
-                    </p>
-                    <div class="social-links">
-                        <a href="https://www.facebook.com/pizzaclub974" target="_blank"><i class="fab fa-facebook"></i></a>
-                        <a href="https://instagram.com/pizzaclub974" target="_blank"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-
-                <div class="footer-section">
-                    <h4>Liens Rapides</h4>
-                    <ul>
-                        <li><a href="#menu">Menu</a></li>
-                        <li><a href="#formules">Formules</a></li>
-                        <li><a href="livraison.html">Livraison</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-section">
-                    <h4>Informations</h4>
-                    <ul>
-                        <li><a href="mentions-legales.html">Mentions légales</a></li>
-                        <li><a href="cgv.html">CGV</a></li>
-                        <li><a href="confidentialite.html">Politique de confidentialité</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-section">
-                    <h4>Contact</h4>
-                    <ul>
-                        <li><a href="tel:0262668230">📞 02 62 66 82 30</a></li>
-                        <li><a href="https://wa.me/262692620062?text=Bonjour%20Pizza%20Club%20!%20" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li>
-                        <li><a href="mailto:contact@pizzaclub.re">📧 contact@pizzaclub.re</a></li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>&copy; 2025 Pizza Club. Tous droits réservés.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- PANIER SIDEBAR -->
-    <div class="cart-sidebar" id="cartSidebar">
-        <div class="cart-header">
-            <h3><i class="fas fa-shopping-cart"></i> Mon Panier</h3>
-            <button class="cart-close" id="cartClose">
-                <i class="fas fa-times"></i>
-            </button>
-        </div>
-
-        <div class="cart-content" id="cartContent">
-            <div class="cart-empty" id="cartEmpty">
-                <i class="fas fa-shopping-cart"></i>
-                <p>Votre panier est vide</p>
-                <small>Ajoutez des pizzas pour commencer</small>
-            </div>
-
-            <div class="cart-items" id="cartItems">
-                <!-- Les articles du panier seront ajoutés ici dynamiquement -->
-            </div>
-
-            <!-- Footer du panier (code promo + résumé + bouton) maintenant dans le scroll -->
-            <div class="cart-footer" id="cartFooter">
-                <!-- Code Promo -->
-                <div class="promo-code-section">
-                    <div class="promo-input-wrapper">
-                        <input type="text" id="promoCodeInput" placeholder="Code promo" maxlength="20">
-                        <button class="btn btn-secondary btn-sm" id="btnApplyPromo" onclick="applyPromoCode()">
-                            <i class="fas fa-tag"></i> Appliquer
-                        </button>
-                    </div>
-                    <div class="promo-message" id="promoMessage"></div>
-                </div>
-
-                <div class="cart-summary">
-                    <div class="summary-row">
-                        <span>Sous-total</span>
-                        <span id="cartSubtotal">0.00€</span>
-                    </div>
-                    <div class="summary-row">
-                        <span>Frais de livraison</span>
-                        <span id="cartDeliveryFee">0.00€</span>
-                    </div>
-                    <div class="summary-row promo-discount" id="promoDiscountRow" style="display: none;">
-                        <span><i class="fas fa-tag"></i> Code promo (LIV10)</span>
-                        <span id="promoDiscountAmount" style="color: #28a745;">-2.00€</span>
-                    </div>
-                    <div class="summary-row total">
-                        <span>Total</span>
-                        <span id="cartTotal">0.00€</span>
-                    </div>
-                </div>
-
-                <button class="btn btn-primary btn-block" id="btnCheckout" onclick="openCheckoutModal()">
-                    <i class="fas fa-check"></i> Valider la commande
-                </button>
-            </div>
-        </div>
+   </div>
+   <div class="cols">
+    <div class="col ok">
+     <h4><i class="fas fa-check-circle"></i> Secteurs livrés — Saint-Pierre (97410)</h4>
+     <div class="chips">
+      <span>Centre-ville</span><span>Terre-Sainte</span><span>Ravine Blanche</span><span>Casabona</span><span>PK3</span><span>Terre Rouge</span><span>Bassin Plat</span><span>Basse Terre</span><span>Ligne Paradis (bas uniquement)</span><span>Badamier</span><span>Jolie Fond</span><span>Grand Bois</span><span>Pierrefonds</span><span>ZI 1 à 4</span>
+     </div>
     </div>
-
-    <!-- MODAL PERSONNALISATION PIZZA -->
-    <div class="modal" id="customizeModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3 id="customizeModalTitle">Personnaliser votre pizza</h3>
-                <button class="modal-close" onclick="closeCustomizeModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body" id="customizeModalBody">
-                <!-- Taille -->
-                <div class="customize-section" id="sizeSectionPizza">
-                    <h4>Taille</h4>
-                    <div class="size-options">
-                        <label class="size-option" id="size-petite-option" style="display: none;">
-                            <input type="radio" name="size" value="petite" data-price="0">
-                            <span>Marmaille (26cm)</span>
-                        </label>
-                        <label class="size-option">
-                            <input type="radio" name="size" value="moyenne" data-price="0" checked>
-                            <span>33cm</span>
-                        </label>
-                        <label class="size-option">
-                            <input type="radio" name="size" value="grande" data-price="0">
-                            <span>40cm</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Base -->
-                <div class="customize-section" id="baseSectionPizza">
-                    <h4>Base de la pizza</h4>
-                    <div class="base-options">
-                        <label class="base-option">
-                            <input type="radio" name="base" value="tomate" data-price="0" checked>
-                            <span>Sauce Tomate (base incluse)</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="base" value="creme" data-price-33="1" data-price-40="1.5">
-                            <span id="cremeBaseLabel">Crème fraîche (+1.00€ en 33cm / +1.50€ en 40cm)</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="base" value="mozza" data-price-33="1" data-price-40="1.5">
-                            <span id="mozzaBaseLabel">Mozzarella (+1.00€ en 33cm / +1.50€ en 40cm)</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="base" value="creme_mozza" data-price-33="2" data-price-40="3">
-                            <span id="cremeMozzaBaseLabel">Crème + Mozzarella (+2.00€ en 33cm / +3.00€ en 40cm)</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Ingrédients à retirer -->
-                <div class="customize-section">
-                    <h4>Retirer des ingrédients</h4>
-                    <div class="ingredients-remove" id="ingredientsRemove">
-                        <!-- Généré dynamiquement -->
-                    </div>
-                </div>
-
-                <!-- Ingrédients à ajouter -->
-                <div class="customize-section" id="addIngredientsSection">
-                    <h4>Ajouter des ingrédients</h4>
-                    <div class="ingredients-add">
-                        <!-- Option spéciale -->
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="maxiGarniture" data-price="3">
-                            <span><strong>🌟 Maxi Garniture <small>(+3.00€)</small></strong></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Viandes</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="bouchon" data-price="1.5">
-                            <span>+ Bouchon <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="boeuf" data-price="1.5">
-                            <span>+ Bœuf haché <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="chorizo" data-price="1.5">
-                            <span>+ Chorizo <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="jambon" data-price="1.5">
-                            <span>+ Jambon/Épaule <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="lardons" data-price="1.5">
-                            <span>+ Lardons <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="merguez" data-price="1.5">
-                            <span>+ Merguez poulet <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="poulet" data-price="1.5">
-                            <span>+ Poulet <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="sarcivePoulet" data-price="1.5">
-                            <span>+ Sarcive poulet <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="saucisseFumee" data-price="1.5">
-                            <span>+ Saucisse fumée poulet <small>(+1.50€)</small></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Légumes</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="ananas" data-price="1">
-                            <span>+ Ananas <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="capres" data-price="1">
-                            <span>+ Câpres <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="carottes" data-price="1">
-                            <span>+ Carottes <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="champignons" data-price="1">
-                            <span>+ Champignons frais <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="citron" data-price="1">
-                            <span>+ Citron <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="grosPiment" data-price="1">
-                            <span>+ Gros piment 🌶️ <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="mais" data-price="1">
-                            <span>+ Maïs <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="oignons" data-price="1">
-                            <span>+ Oignons <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="olives" data-price="1">
-                            <span>+ Olives <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="poivrons" data-price="1">
-                            <span>+ Poivrons <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="pommesDeTerre" data-price="1">
-                            <span>+ Pommes de terre <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="tomates" data-price="1">
-                            <span>+ Tomates fraîches <small>(+1.00€)</small></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Autres</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="creme" data-price="1">
-                            <span>+ Crème fraîche <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="miel" data-price="0.5">
-                            <span>+ Miel <small>(+0.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="oignonFrit" data-price="1">
-                            <span>+ Oignon frit <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="origan" data-price="0.5">
-                            <span>+ Origan <small>(+0.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="pimentMaison" data-price="0.5">
-                            <span>+ Piment maison 🌶️ <small>(+0.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="sauceAil" data-price="1">
-                            <span>+ Sauce ail <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="oeuf" data-price="1">
-                            <span>+ Œuf <small>(+1.00€)</small></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Fromages</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="bleu" data-price="1">
-                            <span>+ Bleu <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="cheddar" data-price="1">
-                            <span>+ Cheddar <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="chevre" data-price="1">
-                            <span>+ Chèvre <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="emmental" data-price="1">
-                            <span>+ Emmental <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="fromage" data-price="1">
-                            <span>+ Fromage supplémentaire <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="mozzarella" data-price="1">
-                            <span>+ Mozzarella <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="raclette" data-price="1">
-                            <span>+ Raclette <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="reblochon" data-price="1">
-                            <span>+ Reblochon <small>(+1.00€)</small></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Poissons</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="anchois" data-price="1">
-                            <span>+ Anchois <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="crevettes" data-price="1">
-                            <span>+ Crevettes <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="saumon" data-price="1">
-                            <span>+ Saumon fumé <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="thon" data-price="1">
-                            <span>+ Thon <small>(+1.00€)</small></span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Quantité -->
-                <div class="customize-section">
-                    <h4>Quantité</h4>
-                    <div class="quantity-selector">
-                        <button class="qty-btn" onclick="decreaseCustomizeQty()">
-                            <i class="fas fa-minus"></i>
-                        </button>
-                        <input type="number" id="customizeQty" value="1" min="1" max="10" readonly>
-                        <button class="qty-btn" onclick="increaseCustomizeQty()">
-                            <i class="fas fa-plus"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <div class="modal-price">
-                    <span>Prix total:</span>
-                    <span id="customizePrice">0.00€</span>
-                </div>
-                <button class="btn btn-primary" onclick="addCustomizedToCart()">
-                    <i class="fas fa-cart-plus"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
+    <div class="col ko">
+     <h4><i class="fas fa-times-circle"></i> Secteurs non desservis</h4>
+     <div class="chips"><span>Bois d'Olives</span><span>Ligne Paradis Haut</span><span>Mont Vert les Bas</span><span>Mont Vert les Hauts</span></div>
+     <p style="margin-top:.8rem;font-size:.92rem;color:#555">💡 Vous pouvez toujours commander « à emporter » et venir récupérer votre commande au restaurant.</p>
     </div>
-
-    <!-- MODAL PERSONNALISATION L'AMÉRICAINE -->
-    <!-- MODAL PERSONNALISATION SANDWICH -->
-    <div class="modal" id="sandwichCustomizeModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3 id="sandwichModalTitle">Personnaliser le Sandwich</h3>
-                <button class="modal-close" onclick="closeSandwichCustomizeModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-            <div class="modal-body">
-                <!-- Base affichée (fixée par la carte) -->
-                <div class="customize-section">
-                    <h4>Base sélectionnée</h4>
-                    <div id="sandwichBaseDisplay" style="
-                        display:inline-block; background:#fff3cd; border:1px solid #ffc107;
-                        color:#856404; border-radius:8px; padding:8px 16px;
-                        font-weight:700; font-size:15px;
-                    "></div>
-                </div>
-
-                <!-- Suppléments -->
-                <div class="customize-section" id="sandwichOptionsSection">
-                    <h4>Suppléments (+1€ chacun)</h4>
-                    <div class="ingredients-add">
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Spécial Pizza Club (salade, tomate, oignon)" class="sandwich-option-cb" data-price="1"><span>Spécial Pizza Club (salade, tomate, oignon)</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Supplément fromage" class="sandwich-option-cb" data-price="1"><span>Supplément fromage</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Supplément frites" class="sandwich-option-cb" data-price="1"><span>Supplément frites</span></label>
-                    </div>
-                    <h4 style="margin-top:12px;">Ingrédient supplémentaire (+1€)</h4>
-                    <div class="ingredients-add">
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Ingrédient sup. Jambon" class="sandwich-option-cb" data-price="1"><span>Jambon</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Ingrédient sup. Sarcive" class="sandwich-option-cb" data-price="1"><span>Sarcive</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Ingrédient sup. Merguez" class="sandwich-option-cb" data-price="1"><span>Merguez</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Ingrédient sup. Thon" class="sandwich-option-cb" data-price="1"><span>Thon</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Ingrédient sup. Poulet" class="sandwich-option-cb" data-price="1"><span>Poulet</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Ingrédient sup. Saucisse" class="sandwich-option-cb" data-price="1"><span>Saucisse</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Ingrédient sup. Saumon" class="sandwich-option-cb" data-price="1"><span>Saumon</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="Ingrédient sup. Légumes" class="sandwich-option-cb" data-price="1"><span>Légumes</span></label>
-                    </div>
-                </div>
-
-                <!-- Sauces (2 choix) -->
-                <div class="customize-section">
-                    <h4>Choisir 2 sauces</h4>
-                    <div class="ingredients-add" id="sandwichSauces">
-                        <label class="ingredient-checkbox"><input type="checkbox" value="tunisienne" class="sandwich-sauce-cb"><span>Tunisienne</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="barbecue" class="sandwich-sauce-cb"><span>Barbecue</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="algerienne" class="sandwich-sauce-cb"><span>Algérienne</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="brazil" class="sandwich-sauce-cb"><span>Brazil</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="ketchup" class="sandwich-sauce-cb"><span>Ketchup</span></label>
-                        <label class="ingredient-checkbox"><input type="checkbox" value="mayonnaise" class="sandwich-sauce-cb"><span>Mayonnaise</span></label>
-                    </div>
-                    <p id="sandwichSauceWarning" style="color:red;display:none;margin-top:8px;">Veuillez sélectionner exactement 2 sauces</p>
-                </div>
-
-                <!-- Quantité -->
-                <div class="customize-section">
-                    <h4>Quantité</h4>
-                    <div class="quantity-controls">
-                        <button class="qty-btn" onclick="changeSandwichQty(-1)">-</button>
-                        <input type="number" id="sandwichQty" value="1" min="1" max="10" readonly style="width:50px;text-align:center;font-size:18px;border:1px solid #ddd;border-radius:4px;padding:5px;">
-                        <button class="qty-btn" onclick="changeSandwichQty(1)">+</button>
-                    </div>
-                </div>
-            </div>
-            <div class="modal-footer">
-                <div class="modal-price">
-                    <span>Prix total :</span>
-                    <span id="sandwichPrice">7.00€</span>
-                </div>
-                <button class="btn btn-primary" onclick="addSandwichToCart()">
-                    <i class="fas fa-shopping-cart"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL PERSONNALISATION PIZZA AMERICAINE -->
-    <div class="modal" id="americaineCustomizeModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3>Personnaliser L'Américaine</h3>
-                <button class="modal-close" onclick="closeAmericaineCustomizeModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <!-- Taille -->
-                <div class="customize-section">
-                    <h4>Taille</h4>
-                    <div class="size-options">
-                        <label class="size-option">
-                            <input type="radio" name="americaineSize" value="moyenne" data-price="0" checked>
-                            <span>33cm - 16.90€</span>
-                        </label>
-                        <label class="size-option">
-                            <input type="radio" name="americaineSize" value="grande" data-price="0">
-                            <span>40cm - 18.90€</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Base de viande -->
-                <div class="customize-section">
-                    <h4>Choix de la base</h4>
-                    <div class="base-options">
-                        <label class="base-option">
-                            <input type="radio" name="americaineBase" value="jambon" data-price="0" checked>
-                            <span>Jambon</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="americaineBase" value="sarcive" data-price="0">
-                            <span>Sarcive</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="americaineBase" value="merguez" data-price="0">
-                            <span>Merguez</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="americaineBase" value="thon" data-price="0">
-                            <span>Thon</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="americaineBase" value="saumon" data-price="1">
-                            <span>Saumon <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="americaineBase" value="boeuf" data-price="1">
-                            <span>Bœuf <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="americaineBase" value="poulet" data-price="1">
-                            <span>Poulet <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="americaineBase" value="fromages3" data-price="1">
-                            <span>3 Fromages <small>(+1.00€)</small></span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Sauces (2 choix obligatoires) -->
-                <div class="customize-section">
-                    <h4>Choisir 2 sauces</h4>
-                    <div class="ingredients-add" id="americaineSauces">
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="tunisienne" class="sauce-checkbox">
-                            <span>Tunisienne</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="barbecue" class="sauce-checkbox">
-                            <span>Barbecue</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="algerienne" class="sauce-checkbox">
-                            <span>Algérienne</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="brazil" class="sauce-checkbox">
-                            <span>Brazil</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="ketchup" class="sauce-checkbox">
-                            <span>Ketchup</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="mayonnaise" class="sauce-checkbox">
-                            <span>Mayonnaise</span>
-                        </label>
-                    </div>
-                    <p id="sauceWarning" style="color: red; display: none; margin-top: 10px;">Veuillez sélectionner exactement 2 sauces</p>
-                </div>
-
-                <!-- Ingrédients à retirer -->
-                <div class="customize-section">
-                    <h4>Retirer des ingrédients</h4>
-                    <div class="ingredients-remove" id="americaineIngredientsRemove">
-                        <!-- Généré dynamiquement -->
-                    </div>
-                </div>
-
-                <!-- Ingrédients à ajouter -->
-                <div class="customize-section">
-                    <h4>Ajouter des ingrédients</h4>
-                    <div class="ingredients-add" id="americaineIngredientsAdd">
-                        <!-- Option spéciale -->
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="maxiGarniture" data-price="3">
-                            <span><strong>🌟 Maxi Garniture <small>(+3.00€)</small></strong></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Viandes</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="bouchon" data-price="1.5">
-                            <span>+ Bouchon <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="boeuf" data-price="1.5">
-                            <span>+ Bœuf haché <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="chorizo" data-price="1.5">
-                            <span>+ Chorizo <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="jambon" data-price="1.5">
-                            <span>+ Jambon/Épaule <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="lardons" data-price="1.5">
-                            <span>+ Lardons <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="merguez" data-price="1.5">
-                            <span>+ Merguez poulet <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="poulet" data-price="1.5">
-                            <span>+ Poulet <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="sarcivePoulet" data-price="1.5">
-                            <span>+ Sarcive poulet <small>(+1.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="saucisseFumee" data-price="1.5">
-                            <span>+ Saucisse fumée poulet <small>(+1.50€)</small></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Légumes</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="ananas" data-price="1">
-                            <span>+ Ananas <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="capres" data-price="1">
-                            <span>+ Câpres <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="carottes" data-price="1">
-                            <span>+ Carottes <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="champignons" data-price="1">
-                            <span>+ Champignons frais <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="citron" data-price="1">
-                            <span>+ Citron <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="grosPiment" data-price="1">
-                            <span>+ Gros piment 🌶️ <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="mais" data-price="1">
-                            <span>+ Maïs <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="oignons" data-price="1">
-                            <span>+ Oignons <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="olives" data-price="1">
-                            <span>+ Olives <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="poivrons" data-price="1">
-                            <span>+ Poivrons <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="pommesDeTerre" data-price="1">
-                            <span>+ Pommes de terre <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="tomates" data-price="1">
-                            <span>+ Tomates fraîches <small>(+1.00€)</small></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Autres</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="creme" data-price="1">
-                            <span>+ Crème fraîche <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="miel" data-price="0.5">
-                            <span>+ Miel <small>(+0.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="oignonFrit" data-price="1">
-                            <span>+ Oignon frit <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="origan" data-price="0.5">
-                            <span>+ Origan <small>(+0.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="pimentMaison" data-price="0.5">
-                            <span>+ Piment maison 🌶️ <small>(+0.50€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="sauceAil" data-price="1">
-                            <span>+ Sauce ail <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="oeuf" data-price="1">
-                            <span>+ Œuf <small>(+1.00€)</small></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Fromages</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="bleu" data-price="1">
-                            <span>+ Bleu <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="cheddar" data-price="1">
-                            <span>+ Cheddar <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="chevre" data-price="1">
-                            <span>+ Chèvre <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="emmental" data-price="1">
-                            <span>+ Emmental <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="fromage" data-price="1">
-                            <span>+ Fromage supplémentaire <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="mozzarella" data-price="1">
-                            <span>+ Mozzarella <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="raclette" data-price="1">
-                            <span>+ Raclette <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="reblochon" data-price="1">
-                            <span>+ Reblochon <small>(+1.00€)</small></span>
-                        </label>
-                        
-                        <div style="margin-top: 15px; font-weight: 600; color: #333; border-top: 1px solid #ddd; padding-top: 10px;">Poissons</div>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="anchois" data-price="1">
-                            <span>+ Anchois <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="crevettes" data-price="1">
-                            <span>+ Crevettes <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="saumon" data-price="1">
-                            <span>+ Saumon fumé <small>(+1.00€)</small></span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="thon" data-price="1">
-                            <span>+ Thon <small>(+1.00€)</small></span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Quantité -->
-                <div class="customize-section">
-                    <h4>Quantité</h4>
-                    <div class="quantity-selector">
-                        <button class="qty-btn" onclick="decreaseAmericaineQty()">
-                            <i class="fas fa-minus"></i>
-                        </button>
-                        <input type="number" id="americaineQty" value="1" min="1" max="10" readonly>
-                        <button class="qty-btn" onclick="increaseAmericaineQty()">
-                            <i class="fas fa-plus"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <div class="modal-price">
-                    <span>Prix total:</span>
-                    <span id="americainePrice">16.90€</span>
-                </div>
-                <button class="btn btn-primary" onclick="addCustomizedAmericaineToCart()">
-                    <i class="fas fa-cart-plus"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL PERSONNALISATION PÂTES -->
-    <div class="modal" id="patesCustomizeModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3 id="patesModalTitle">Personnaliser vos pâtes</h3>
-                <button class="modal-close" onclick="closePatesCustomizeModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <!-- Taille -->
-                <div class="customize-section">
-                    <h4>Taille</h4>
-                    <div class="size-options">
-                        <label class="size-option">
-                            <input type="radio" name="patesSize" value="L" data-price="0" checked>
-                            <span>L - 8.90€</span>
-                        </label>
-                        <label class="size-option">
-                            <input type="radio" name="patesSize" value="XL" data-price="3">
-                            <span>XL - 11.90€</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Base -->
-                <div class="customize-section">
-                    <h4>Type de pâtes</h4>
-                    <div class="base-options">
-                        <label class="base-option">
-                            <input type="radio" name="patesBase" value="classique" data-price="0" checked>
-                            <span>Classique</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="patesBase" value="farciselonarrivage" data-price-l="1.5" data-price-xl="2">
-                            <span>Farci selon arrivage <small>(+1.50€ L / +2€ XL)</small></span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="patesBase" value="gnocchi" data-price-l="1.5" data-price-xl="2">
-                            <span>Gnocchi <small>(+1.50€ L / +2€ XL)</small></span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Suppléments -->
-                <div class="customize-section">
-                    <h4>Suppléments</h4>
-                    <div class="ingredients-add">
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="supplementL" data-price-l="1" data-price-xl="1.5">
-                            <span>+ Supplément <small>(+1€ pour L / +1.50€ pour XL)</small></span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Quantité -->
-                <div class="customize-section">
-                    <h4>Quantité</h4>
-                    <div class="quantity-selector">
-                        <button class="qty-btn" onclick="decreasePatesQty()">
-                            <i class="fas fa-minus"></i>
-                        </button>
-                        <input type="number" id="patesQty" value="1" min="1" max="10" readonly>
-                        <button class="qty-btn" onclick="increasePatesQty()">
-                            <i class="fas fa-plus"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <div class="modal-price">
-                    <span>Prix total:</span>
-                    <span id="patesPrice">8.90€</span>
-                </div>
-                <button class="btn btn-primary" onclick="addCustomizedPatesToCart()">
-                    <i class="fas fa-cart-plus"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL PERSONNALISATION SALADE -->
-    <div class="modal" id="saladeCustomizeModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3 id="saladeModalTitle">Personnaliser votre salade</h3>
-                <button class="modal-close" onclick="closeSaladeCustomizeModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <!-- Info importante -->
-                <div style="background: #e8f5e9; border-left: 4px solid #4caf50; padding: 15px; margin-bottom: 20px; border-radius: 4px;">
-                    <p style="margin: 0; color: #2e7d32; font-weight: 600; font-size: 1rem;">
-                        ✓ Les salades sont accompagnées de pain maison et de vinaigrette
-                    </p>
-                </div>
-
-                <!-- Base -->
-                <div class="customize-section">
-                    <h4>Choisir ta base</h4>
-                    <div class="base-options">
-                        <label class="base-option">
-                            <input type="radio" name="saladeBase" value="Salade verte" checked>
-                            <span>Salade verte</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="saladeBase" value="Pâtes">
-                            <span>Pâtes</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Suppléments -->
-                <div class="customize-section">
-                    <h4>Suppléments (+1€)</h4>
-                    <div class="ingredients-add">
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="supplement" data-price="1">
-                            <span>Supplément (+1.00€)</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Extras -->
-                <div class="customize-section">
-                    <h4>Extras supplémentaires</h4>
-                    <div class="ingredients-add">
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="vinaigrette" data-price="0.5">
-                            <span>Vinaigrette supplémentaire (+0.50€)</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="checkbox" value="pain" data-price="0.5">
-                            <span>Pain supplémentaire (+0.50€)</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Quantité -->
-                <div class="customize-section">
-                    <h4>Quantité</h4>
-                    <div class="quantity-selector">
-                        <button class="qty-btn" onclick="decreaseSaladeQty()">
-                            <i class="fas fa-minus"></i>
-                        </button>
-                        <input type="number" id="saladeQty" value="1" min="1" max="10" readonly>
-                        <button class="qty-btn" onclick="increaseSaladeQty()">
-                            <i class="fas fa-plus"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <div class="modal-price">
-                    <span>Prix total:</span>
-                    <span id="saladePrice">8.90€</span>
-                </div>
-                <button class="btn btn-primary" onclick="addCustomizedSaladeToCart()">
-                    <i class="fas fa-cart-plus"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL PERSONNALISATION BUNS -->
-    <div class="modal" id="bunsCustomizeModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3 id="bunsModalTitle">Commander votre Bun</h3>
-                <button class="modal-close" onclick="closeBunsCustomizeModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <!-- Quantité -->
-                <div class="customize-section">
-                    <h4>Quantité</h4>
-                    <div class="size-options">
-                        <label class="size-option">
-                            <input type="radio" name="bunsQty" value="1" data-price="4.50" checked>
-                            <span>1 Bun - 4.50€</span>
-                        </label>
-                        <label class="size-option">
-                            <input type="radio" name="bunsQty" value="2" data-price="8.40">
-                            <span>2 Buns - 8.40€</span>
-                        </label>
-                        <label class="size-option">
-                            <input type="radio" name="bunsQty" value="3" data-price="12.50">
-                            <span>3 Buns - 12.50€</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Base -->
-                <div class="customize-section">
-                    <h4>Base (optionnelle)</h4>
-                    <div class="base-options">
-                        <label class="base-option">
-                            <input type="radio" name="bunsBase" value="none" checked>
-                            <span>Sans base</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="bunsBase" value="creme" data-price="0.5">
-                            <span>Crème (+0.50€)</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="bunsBase" value="tomate" data-price="0">
-                            <span>Tomate (gratuite)</span>
-                        </label>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <div class="modal-price">
-                    <span>Prix total:</span>
-                    <span id="bunsPrice">4.50€</span>
-                </div>
-                <button class="btn btn-primary" onclick="addCustomizedBunsToCart()">
-                    <i class="fas fa-cart-plus"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL PERSONNALISATION ROLLS -->
-    <div class="modal" id="rollsCustomizeModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3 id="rollsModalTitle">Personnaliser votre Roll</h3>
-                <button class="modal-close" onclick="closeRollsCustomizeModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <!-- Avertissement ingrédients obligatoires -->
-                <div style="background: #fff3e0; border-left: 4px solid #ff9800; padding: 15px; margin-bottom: 20px; border-radius: 4px;">
-                    <p style="margin: 0; color: #e65100; font-weight: 600; font-size: 1rem;">
-                        ⚠️ Vous devez obligatoirement sélectionner 2 ingrédients
-                    </p>
-                </div>
-
-                <!-- Base -->
-                <div class="customize-section">
-                    <h4>Choisir la base</h4>
-                    <div class="base-options">
-                        <label class="base-option">
-                            <input type="radio" name="rollsBase" value="creme" checked>
-                            <span>Crème</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="rollsBase" value="tomate">
-                            <span>Tomate</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Ingrédients (2 obligatoires) -->
-                <div class="customize-section">
-                    <h4>Choisir 2 ingrédients (inclus) <span style="color: #f44336;">*</span></h4>
-                    <div id="rollsIngredients" class="ingredients-add">
-                        <!-- Généré dynamiquement -->
-                    </div>
-                    <p style="font-size: 0.9rem; color: #666; margin-top: 10px;">
-                        <span id="rollsIngredientsCount" style="font-weight: bold; font-size: 1.1rem;">0/2</span> ingrédients sélectionnés
-                    </p>
-                </div>
-
-                <!-- Quantité -->
-                <div class="customize-section">
-                    <h4>Quantité</h4>
-                    <div class="quantity-selector">
-                        <button class="qty-btn" onclick="decreaseRollsQty()">
-                            <i class="fas fa-minus"></i>
-                        </button>
-                        <input type="number" id="rollsQty" value="1" min="1" max="10" readonly>
-                        <button class="qty-btn" onclick="increaseRollsQty()">
-                            <i class="fas fa-plus"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <div class="modal-price">
-                    <span>Prix total:</span>
-                    <span id="rollsPrice">7.90€</span>
-                </div>
-                <button class="btn btn-primary" onclick="addCustomizedRollsToCart()">
-                    <i class="fas fa-cart-plus"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL HEURE DE LIVRAISON (première commande) -->
-    <div class="modal" id="deliveryTimeModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3><i class="fas fa-clock"></i> Quand souhaitez-vous être livré ?</h3>
-            </div>
-
-            <div class="modal-body">
-                <p style="text-align: center; margin-bottom: 20px; color: #666;">
-                    Cette information nous permet de vous proposer les offres adaptées
-                </p>
-
-                <div id="closedWarning" style="display: none; background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin-bottom: 20px; border-radius: 4px;">
-                    <p style="margin: 0; color: #856404; font-weight: 600;">
-                        <i class="fas fa-info-circle"></i> Nous sommes actuellement fermés
-                    </p>
-                    <p style="margin: 5px 0 0 0; color: #856404; font-size: 0.9rem;">
-                        Heures d'ouverture des commandes : 10h-14h et 17h-21h<br>
-                        Vous pouvez programmer votre commande pour plus tard
-                    </p>
-                </div>
-
-                <div class="delivery-options">
-                    <label class="delivery-option">
-                        <input type="radio" name="globalDeliveryTime" value="maintenant" checked>
-                        <div class="option-card">
-                            <i class="fas fa-clock"></i>
-                            <span>Maintenant</span>
-                            <small>Dès que possible</small>
-                        </div>
-                    </label>
-                    <label class="delivery-option">
-                        <input type="radio" name="globalDeliveryTime" value="programmee">
-                        <div class="option-card">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>Programmée</span>
-                            <small>Choisir l'heure</small>
-                        </div>
-                    </label>
-                </div>
-
-                <div id="globalScheduledSection" style="display: none; margin-top: 20px;">
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="globalScheduledDate">Date de livraison</label>
-                            <input type="date" id="globalScheduledDate" name="globalScheduledDate" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
-                        </div>
-                        <div class="form-group">
-                            <label for="globalScheduledHour">Heure de livraison</label>
-                            <input type="time" step="900" id="globalScheduledHour" name="globalScheduledHour" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <button class="btn btn-secondary" onclick="cancelDeliveryTime()">
-                    <i class="fas fa-times"></i> Annuler
-                </button>
-                <button class="btn btn-primary" onclick="confirmDeliveryTime()">
-                    <i class="fas fa-check"></i> Valider
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL CONFIRMATION HEURE DE LIVRAISON -->
-    <div class="modal" id="deliveryConfirmModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3><i class="fas fa-check-circle"></i> Confirmer votre choix</h3>
-            </div>
-
-            <div class="modal-body">
-                <div style="background: #e3f2fd; border-left: 4px solid #2196F3; padding: 20px; margin-bottom: 20px; border-radius: 4px;">
-                    <p id="deliveryConfirmMessage" style="margin: 0; color: #1565C0; font-size: 1.1rem; line-height: 1.6;">
-                        <!-- Le message sera inséré ici par JavaScript -->
-                    </p>
-                </div>
-                
-                <p style="text-align: center; color: #666; margin-top: 15px;">
-                    Voulez-vous continuer avec ce choix ?
-                </p>
-            </div>
-
-            <div class="modal-footer">
-                <button class="btn btn-secondary" onclick="cancelDeliveryChoice()">
-                    <i class="fas fa-arrow-left"></i> Retour
-                </button>
-                <button class="btn btn-primary" onclick="confirmDeliveryChoice()">
-                    <i class="fas fa-check"></i> Confirmer
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL MARMAILLE CHOIX VIANDE -->
-    <!-- MODAL LA COMPO : base au choix + 4 ingrédients inclus -->
-    <div class="modal" id="compoModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3>🧩 La Compo — composez votre pizza</h3>
-                <button class="modal-close" onclick="closeCompoModal()"><i class="fas fa-times"></i></button>
-            </div>
-            <div class="modal-body">
-                <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin-bottom: 20px; border-radius: 4px; color: #856404;">
-                    <i class="fas fa-info-circle"></i> <strong>Inclus :</strong> base tomate ou crème, mix fromages (emmental + mozzarella), olives et
-                    <strong>4 ingrédients au choix</strong>. À partir du 5<sup>e</sup> ingrédient : supplément normal.
-                </div>
-                <div class="customize-section">
-                    <h4>Taille</h4>
-                    <div class="size-options">
-                        <label class="size-option"><input type="radio" name="compoSize" value="moyenne" checked><span class="size-label">33cm<br><small>16.90€</small></span></label>
-                        <label class="size-option"><input type="radio" name="compoSize" value="grande"><span class="size-label">40cm<br><small>19.90€</small></span></label>
-                    </div>
-                </div>
-                <div class="customize-section">
-                    <h4>Base</h4>
-                    <div class="base-options">
-                        <label class="base-option"><input type="radio" name="compoBase" value="tomate" checked><span>Sauce Tomate (incluse)</span></label>
-                        <label class="base-option"><input type="radio" name="compoBase" value="creme"><span>Crème fraîche (incluse)</span></label>
-                        <label class="base-option"><input type="radio" name="compoBase" value="mozza"><span id="compoMozzaLabel">Mozzarella (+1.00€ en 33cm / +1.50€ en 40cm)</span></label>
-                    </div>
-                </div>
-                <div class="customize-section">
-                    <h4>Vos ingrédients <span id="compoCounter" style="font-weight:600;color:#c0392b;"></span></h4>
-                    <div id="compoIngredients"></div>
-                    <label class="ingredient-checkbox" style="margin-top:10px;"><input type="checkbox" id="compoNoOlives"><span>Sans olives</span></label>
-                </div>
-                <div class="customize-section">
-                    <div style="display: flex; justify-content: space-between; align-items: center;">
-                        <div>
-                            <label style="font-weight: 600; margin-right: 10px;">Quantité :</label>
-                            <input type="number" id="compoQty" min="1" max="10" value="1" style="width: 80px; padding: 8px; border: 2px solid #ddd; border-radius: 4px; text-align: center; font-size: 1.1rem;">
-                        </div>
-                        <div class="customize-price-display"><span class="price-label">Total :</span> <span class="price-value" id="compoPrice">16.90€</span></div>
-                    </div>
-                </div>
-            </div>
-            <div class="modal-footer">
-                <button class="btn btn-primary btn-block" onclick="addCompoToCart()"><i class="fas fa-shopping-cart"></i> Ajouter au panier</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL MOITIÉ-MOITIÉ : deux pizzas en une -->
-    <div class="modal" id="moitieModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3>½ + ½ Moitié-Moitié</h3>
-                <button class="modal-close" onclick="closeMoitieModal()"><i class="fas fa-times"></i></button>
-            </div>
-            <div class="modal-body">
-                <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin-bottom: 20px; border-radius: 4px; color: #856404;">
-                    <i class="fas fa-info-circle"></i> Une pizza, <strong>deux moitiés au choix</strong>. <strong>+1€</strong> si une moitié est la Burger ou l'Américaine.
-                </div>
-                <div class="customize-section">
-                    <h4>Taille</h4>
-                    <div class="size-options">
-                        <label class="size-option"><input type="radio" name="moitieSize" value="moyenne" checked><span class="size-label">33cm<br><small>16.90€</small></span></label>
-                        <label class="size-option"><input type="radio" name="moitieSize" value="grande"><span class="size-label">40cm<br><small>19.90€</small></span></label>
-                    </div>
-                </div>
-                <div class="customize-section">
-                    <h4>Première moitié <span style="color:#c0392b;font-weight:700;">(obligatoire)</span></h4>
-                    <select id="moitieA" style="width:100%;padding:12px;border:2px solid #ddd;border-radius:8px;font-size:1rem;"></select>
-                    <p id="moitieAInfo" style="margin:6px 0 0;color:#777;font-size:.9rem;"></p>
-                </div>
-                <div class="customize-section">
-                    <h4>Deuxième moitié <span style="color:#c0392b;font-weight:700;">(obligatoire)</span></h4>
-                    <select id="moitieB" style="width:100%;padding:12px;border:2px solid #ddd;border-radius:8px;font-size:1rem;"></select>
-                    <p id="moitieBInfo" style="margin:6px 0 0;color:#777;font-size:.9rem;"></p>
-                </div>
-                <div class="customize-section">
-                    <h4>Base</h4>
-                    <div class="base-options">
-                        <label class="base-option"><input type="radio" name="moitieBase" value="tomate" checked><span>Sauce Tomate (incluse)</span></label>
-                        <label class="base-option"><input type="radio" name="moitieBase" value="creme"><span id="moitieCremeLabel">Crème fraîche (+1.00€)</span></label>
-                        <label class="base-option"><input type="radio" name="moitieBase" value="mozza"><span id="moitieMozzaLabel">Mozzarella (+1.00€)</span></label>
-                    </div>
-                </div>
-                <div class="customize-section">
-                    <h4>Suppléments (facultatif)</h4>
-                    <div id="moitieIngredients"></div>
-                </div>
-                <div class="customize-section">
-                    <div style="display: flex; justify-content: space-between; align-items: center;">
-                        <div>
-                            <label style="font-weight: 600; margin-right: 10px;">Quantité :</label>
-                            <input type="number" id="moitieQty" min="1" max="10" value="1" style="width: 80px; padding: 8px; border: 2px solid #ddd; border-radius: 4px; text-align: center; font-size: 1.1rem;">
-                        </div>
-                        <div class="customize-price-display"><span class="price-label">Total :</span> <span class="price-value" id="moitiePrice">16.90€</span></div>
-                    </div>
-                    <p id="moitieSupplementNote" style="margin:8px 0 0;color:#c0392b;font-weight:600;"></p>
-                </div>
-            </div>
-            <div class="modal-footer">
-                <button class="btn btn-primary btn-block" onclick="addMoitieToCart()"><i class="fas fa-shopping-cart"></i> Ajouter au panier</button>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal" id="marmailleModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3><i class="fas fa-child"></i> Pizza Marmaille - 26cm</h3>
-                <button class="modal-close" onclick="closeMarmailleModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin-bottom: 25px; border-radius: 4px;">
-                    <p style="margin: 0; color: #856404; font-size: 1rem;">
-                        <i class="fas fa-info-circle"></i> Pizza 26cm uniquement • 8,40€<br>
-                        <strong>Aucun supplément possible</strong> sur la Marmaille : choisissez simplement jambon ou poulet.
-                    </p>
-                </div>
-
-                <!-- CHOIX DE LA VIANDE -->
-                <div class="customize-section">
-                    <h4><i class="fas fa-drumstick-bite"></i> Choix de la viande <span style="color:#c62828;font-weight:700;">(obligatoire)</span></h4>
-                    <div class="size-options" style="display: flex; gap: 15px; justify-content: center;">
-                        <label class="size-option">
-                            <input type="radio" name="marmailleViande" value="jambon">
-                            <span class="size-label">
-                                <i class="fas fa-bacon"></i> Jambon
-                            </span>
-                        </label>
-                        <label class="size-option">
-                            <input type="radio" name="marmailleViande" value="poulet">
-                            <span class="size-label">
-                                <i class="fas fa-drumstick-bite"></i> Poulet
-                            </span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- RETIRER DES INGRÉDIENTS -->
-                <div class="customize-section">
-                    <h4><i class="fas fa-minus-circle"></i> Retirer des ingrédients</h4>
-                    <div class="ingredients-remove" id="marmailleIngredientsRemove">
-                        <!-- Sera rempli dynamiquement -->
-                    </div>
-                </div>
-
-                <!-- QUANTITÉ ET PRIX -->
-                <div class="customize-section">
-                    <div style="display: flex; justify-content: space-between; align-items: center;">
-                        <div>
-                            <label style="font-weight: 600; margin-right: 10px;">Quantité :</label>
-                            <input type="number" id="marmailleQty" min="1" value="1" style="width: 80px; padding: 8px; border: 2px solid #ddd; border-radius: 4px; text-align: center; font-size: 1.1rem;">
-                        </div>
-                        <div class="customize-price-display">
-                            <span class="price-label">Total :</span>
-                            <span class="price-value" id="marmaillePrice">8.40€</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <button class="btn btn-primary btn-block" onclick="addMarmailleToCart()">
-                    <i class="fas fa-shopping-cart"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL PROMO 2 PIZZAS -->
-    <div class="modal" id="promoModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3><i class="fas fa-gift"></i> Offre Spéciale Soir !</h3>
-                <button class="modal-close" onclick="closePromoModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <div class="promo-message">
-                    <p style="text-align: center; font-size: 1.1rem; margin-bottom: 20px;">
-                        🎉 Vous avez 2 pizzas dans votre panier !<br>
-                        <strong>Choisissez votre cadeau :</strong>
-                    </p>
-                </div>
-
-                <div class="promo-options" style="display: flex; gap: 20px; flex-wrap: wrap;">
-                    <button class="promo-option-btn" onclick="selectPromo('margherita')" style="flex: 1; min-width: 200px; padding: 20px; background: white; border: 3px solid #ddd; border-radius: 10px; cursor: pointer; transition: all 0.3s;">
-                        <div style="text-align: center;">
-                            <i class="fas fa-pizza-slice" style="font-size: 2rem; color: #FF0000; margin-bottom: 10px;"></i>
-                            <h4 style="margin: 10px 0;">1 Pizza Margherita</h4>
-                            <p style="color: #666; font-size: 0.9rem;">Offerte</p>
-                        </div>
-                    </button>
-
-                    <button class="promo-option-btn" onclick="selectPromo('boissons')" style="flex: 1; min-width: 200px; padding: 20px; background: white; border: 3px solid #ddd; border-radius: 10px; cursor: pointer; transition: all 0.3s;">
-                        <div style="text-align: center;">
-                            <i class="fas fa-glass-whiskey" style="font-size: 2rem; color: #FF0000; margin-bottom: 10px;"></i>
-                            <h4 style="margin: 10px 0;">2 Boissons 33cl</h4>
-                            <p style="color: #666; font-size: 0.9rem;">Offertes</p>
-                        </div>
-                    </button>
-                </div>
-
-                <p style="text-align: center; margin-top: 20px; color: #999; font-size: 0.9rem;">
-                    <i class="fas fa-moon"></i> Offre valable uniquement le soir
-                </p>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL SÉLECTION BOISSONS PROMO -->
-    <div class="modal" id="promoBoissonsModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3><i class="fas fa-glass-whiskey"></i> Choisissez vos 2 boissons</h3>
-                <button class="modal-close" onclick="closePromoBoissonsModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <div style="background: #e3f2fd; border-left: 4px solid #2196F3; padding: 15px; margin-bottom: 25px; border-radius: 4px;">
-                    <p style="margin: 0; color: #1565C0; font-size: 1rem;">
-                        <i class="fas fa-gift"></i> Sélectionnez 2 boissons 33cl offertes
-                    </p>
-                </div>
-
-                <div class="boissons-selection">
-                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
-                        <button class="boisson-btn" data-boisson="Coca-Cola" onclick="selectPromoBoisson(this, 'Coca-Cola')">
-                            <i class="fas fa-glass-whiskey"></i>
-                            <span>Coca-Cola</span>
-                        </button>
-                        <button class="boisson-btn" data-boisson="Thé Pêche" onclick="selectPromoBoisson(this, 'Thé Pêche')">
-                            <i class="fas fa-mug-hot"></i>
-                            <span>Thé Pêche</span>
-                        </button>
-                        <button class="boisson-btn" data-boisson="Thé Melon" onclick="selectPromoBoisson(this, 'Thé Melon')">
-                            <i class="fas fa-mug-hot"></i>
-                            <span>Thé Melon</span>
-                        </button>
-                        <button class="boisson-btn" data-boisson="Sambo" onclick="selectPromoBoisson(this, 'Sambo')">
-                            <i class="fas fa-wine-bottle"></i>
-                            <span>Sambo</span>
-                        </button>
-                        <button class="boisson-btn" data-boisson="Edena" onclick="selectPromoBoisson(this, 'Edena')">
-                            <i class="fas fa-tint"></i>
-                            <span>Edena</span>
-                        </button>
-                        <button class="boisson-btn" data-boisson="Cilaos" onclick="selectPromoBoisson(this, 'Cilaos')">
-                            <i class="fas fa-tint"></i>
-                            <span>Cilaos</span>
-                        </button>
-                    </div>
-
-                    <div id="selectedBoissonsDisplay" style="margin-top: 25px; padding: 15px; background: #f5f5f5; border-radius: 8px; min-height: 60px;">
-                        <p style="margin: 0 0 10px 0; font-weight: 600; color: #333;"><i class="fas fa-check-circle"></i> Boissons sélectionnées :</p>
-                        <div id="selectedBoissonsList" style="color: #666; font-size: 0.95rem;">
-                            <em>Cliquez sur 2 boissons pour les sélectionner</em>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <button class="btn btn-secondary" onclick="closePromoBoissonsModal()">
-                    <i class="fas fa-times"></i> Annuler
-                </button>
-                <button class="btn btn-primary" onclick="confirmPromoBoissons()">
-                    <i class="fas fa-check"></i> Valider
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL FORMULE MIDI -->
-    <div class="modal" id="formuleMidiModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3><i class="fas fa-sun"></i> Formule Midi</h3>
-                <button class="modal-close" onclick="closeFormuleMidiModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <div class="formule-intro" style="background: #fff3cd; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
-                    <p style="margin: 0; text-align: center;">
-                        <strong>Pizza 26cm + Boisson 33cl offerte</strong><br>
-                        <span style="font-size: 1.5rem; color: var(--primary-color); font-weight: bold;">10.90€</span>
-                        <span style="font-size: 0.9rem; color: #666; display: block; margin-top: 5px;">
-                            *+1€ pour Burger, Américaine ou Pizza du mois
-                        </span>
-                    </p>
-                </div>
-
-                <!-- SECTION 1: Sélection Pizza -->
-                <div class="formule-pizzas-section">
-                    <div class="customize-section">
-                        <h4>Choisir votre pizza 26cm</h4>
-                        <div id="formuleMidiPizzasList" class="formule-items-grid">
-                            <!-- Généré dynamiquement -->
-                        </div>
-                    </div>
-                </div>
-
-                <!-- SECTION 2: Sélection Boisson (masquée au départ) -->
-                <div class="formule-boissons-section" style="display: none;">
-                    <div class="customize-section">
-                        <h4>Choisir votre boisson 33cl (offerte)</h4>
-                        <div id="formuleMidiBoissonsList" class="boissons-grid">
-                            <!-- Généré dynamiquement par JavaScript -->
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <div class="modal-price">
-                    <span>Prix total:</span>
-                    <span id="formuleMidiPrice">10.90€</span>
-                </div>
-                <button class="btn btn-primary btn-confirm-formule" onclick="addFormuleMidiToCart()">
-                    <i class="fas fa-cart-plus"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL MENU PÂTES/SALADE -->
-    <div class="modal" id="menuPatesSaladeModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3><i class="fas fa-utensils"></i> Menu Pâtes/Salade</h3>
-                <button class="modal-close" onclick="closeMenuPatesSaladeModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <div class="formule-intro" style="background: #d1ecf1; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
-                    <p style="margin: 0; text-align: center;">
-                        <strong>Pâte ou Salade + Dessert + Boisson offerte</strong><br>
-                        <span style="font-size: 1.5rem; color: var(--primary-color); font-weight: bold;">12.80€</span>
-                        <span style="font-size: 0.9rem; color: #666; display: block; margin-top: 5px;">
-                            ou 15.80€ pour pâtes XL
-                        </span>
-                    </p>
-                </div>
-
-                <!-- Choix Pâte ou Salade -->
-                <div class="customize-section">
-                    <h4>Choisir Pâte ou Salade</h4>
-                    <div class="base-options">
-                        <label class="base-option">
-                            <input type="radio" name="menuType" value="pate" checked onchange="updateMenuPatesSaladeSelection()">
-                            <span>Pâte</span>
-                        </label>
-                        <label class="base-option">
-                            <input type="radio" name="menuType" value="salade" onchange="updateMenuPatesSaladeSelection()">
-                            <span>Salade</span>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Liste Pâtes -->
-                <div class="customize-section" id="menuPatesSelection" style="display: block;">
-                    <h4>Choisir votre pâte</h4>
-                    <div id="menuPatesList" class="formule-items-grid">
-                        <!-- Généré dynamiquement -->
-                    </div>
-                    <div style="margin-top: 15px;">
-                        <h5>Taille</h5>
-                        <div class="size-options">
-                            <label class="size-option">
-                                <input type="radio" name="menuPateSize" value="L" checked onchange="updateMenuPatesSaladePrice()">
-                                <span>L (12.80€)</span>
-                            </label>
-                            <label class="size-option">
-                                <input type="radio" name="menuPateSize" value="XL" onchange="updateMenuPatesSaladePrice()">
-                                <span>XL (15.80€)</span>
-                            </label>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Liste Salades -->
-                <div class="customize-section" id="menuSaladesSelection" style="display: none;">
-                    <h4>Choisir votre salade</h4>
-                    <div id="menuSaladesList" class="formule-items-grid">
-                        <!-- Généré dynamiquement -->
-                    </div>
-                </div>
-
-                <!-- Sélection Dessert -->
-                <div class="customize-section">
-                    <h4>Choisir votre dessert</h4>
-                    <div id="menuDessertsList" class="formule-items-grid">
-                        <!-- Généré dynamiquement -->
-                    </div>
-                </div>
-
-                <!-- Sélection Boisson -->
-                <div class="customize-section">
-                    <h4>Choisir votre boisson 33cl (offerte)</h4>
-                    <div class="boissons-grid">
-                        <label class="ingredient-checkbox">
-                            <input type="radio" name="menuBoisson" value="Coca-Cola" checked>
-                            <span>Coca-Cola</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="radio" name="menuBoisson" value="Sambo">
-                            <span>Sambo</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="radio" name="menuBoisson" value="Thé Pêche">
-                            <span>Thé Pêche</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="radio" name="menuBoisson" value="Thé Melon">
-                            <span>Thé Melon</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="radio" name="menuBoisson" value="Edena">
-                            <span>Edena</span>
-                        </label>
-                        <label class="ingredient-checkbox">
-                            <input type="radio" name="menuBoisson" value="Cilaos">
-                            <span>Cilaos</span>
-                        </label>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <div class="modal-price">
-                    <span>Prix total:</span>
-                    <span id="menuPatesSaladePrice">12.80€</span>
-                </div>
-                <button class="btn btn-primary" onclick="window.pendingMenuPatesSalade ? confirmMenuPatesSaladeWithBoissonDessert() : addMenuPatesSaladeToCart()">
-                    <i class="fas fa-cart-plus"></i> Ajouter au panier
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL COMMANDE -->
-    <div class="modal" id="checkoutModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content modal-large">
-            <div class="modal-header">
-                <h3>Finaliser votre commande</h3>
-                <button class="modal-close" onclick="closeCheckoutModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-
-            <div class="modal-body">
-                <!-- Étape 1: Mode de commande -->
-                <div class="checkout-step active" id="step1">
-                    <h4>Mode de commande</h4>
-                    <div class="delivery-options">
-                        <label class="delivery-option" id="delivery-option-livraison">
-                            <input type="radio" name="deliveryMode" value="livraison" checked id="radio-livraison">
-                            <div class="option-card">
-                                <i class="fas fa-truck"></i>
-                                <span>Livraison</span>
-                                <small>min. 1h</small>
-                            </div>
-                        </label>
-                        <label class="delivery-option">
-                            <input type="radio" name="deliveryMode" value="emporter" id="radio-emporter">
-                            <div class="option-card">
-                                <i class="fas fa-shopping-bag"></i>
-                                <span>À emporter</span>
-                                <small>15-20 min</small>
-                            </div>
-                        </label>
-                    </div>
-                    
-                    <!-- Message minimum livraison -->
-                    <div id="delivery-minimum-warning" style="display: none; background: #fff3cd; border: 2px solid #ffc107; border-radius: 8px; padding: 12px; margin-top: 15px;">
-                        <p style="margin: 0; color: #856404; font-size: 13px; text-align: center;">
-                            ⚠️ <strong>Commande minimum 10€ pour la livraison</strong><br>
-                            <small>Il vous manque <span id="missing-amount">0.00</span>€ pour activer la livraison</small>
-                        </p>
-                    </div>
-
-                    <!-- Cadre jaune informatif -->
-                    <div style="background: #fff3cd; border: 2px solid #ffc107; border-radius: 8px; padding: 18px; margin-top: 25px;">
-                        <p style="margin: 0; color: #856404; font-size: 15px; text-align: center; line-height: 1.6;">
-                            📞 <strong>Nous vous appellerons pour confirmer votre commande.</strong><br>
-                            🛵 <strong>Livraison : minimum 1h d'attente</strong>, selon le nombre de commandes en cours • 🏃 À emporter environ 20 minutes<br>
-                            <small style="font-size: 11.5px; opacity: 0.85;">Ces délais sont indicatifs et peuvent varier selon l'affluence</small>
-                        </p>
-                    </div>
-
-                    <div style="background: #e3f2fd; border-left: 4px solid #2196F3; padding: 20px; margin-top: 15px; border-radius: 4px;">
-                        <h4 style="margin: 0 0 15px 0; color: #1565C0;">
-                            <i class="fas fa-clock"></i> Votre heure de livraison / retrait
-                        </h4>
-                        <div id="deliveryTimeDisplay" style="color: #333; font-size: 1.1rem;">
-                            <!-- Sera rempli par JavaScript -->
-                        </div>
-                        <button type="button" class="btn btn-secondary" onclick="changeDeliveryTime()" style="margin-top: 12px;">
-                            <i class="fas fa-edit"></i> Modifier la date / l'heure
-                        </button>
-                    </div>
-
-                    <button class="btn btn-primary" onclick="goToStep(2)">Continuer</button>
-                </div>
-
-                <!-- Étape 2: Informations client -->
-                <div class="checkout-step" id="step2">
-                    <h4>Vos informations</h4>
-                    <form id="customerForm" class="checkout-form">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="lastName">Nom *</label>
-                                <input type="text" id="lastName" name="lastName" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="firstName">Prénom *</label>
-                                <input type="text" id="firstName" name="firstName" required>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="company">Entreprise (facultatif)</label>
-                            <input type="text" id="company" name="company" autocomplete="organization" placeholder="Si vous êtes livré dans une entreprise : son nom">
-                        </div>
-
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="phone">Téléphone *</label>
-                                <input type="tel" id="phone" name="phone" required placeholder="06 92 12 34 56">
-                            </div>
-                            <div class="form-group">
-                                <label for="email">Email *</label>
-                                <input type="email" id="email" name="email" required>
-                            </div>
-                        </div>
-
-                        <div class="form-group delivery-only">
-                            <label for="address">Adresse complète *</label>
-                            <input type="text" id="address" name="address" placeholder="Numéro et nom de rue">
-                        </div>
-
-                        <div class="form-row delivery-only">
-                            <div class="form-group">
-                                <label for="postalCode">Code postal *</label>
-                                <input type="text" id="postalCode" name="postalCode" placeholder="Ex : 97410 (à saisir)" inputmode="numeric" maxlength="5">
-                            </div>
-                            <div class="form-group">
-                                <label for="city">Ville *</label>
-                                <input type="text" id="city" name="city" placeholder="Ex : Saint-Pierre (à saisir)">
-                            </div>
-                        </div>
-
-                        <div class="delivery-only" style="background:#FFF3E0;border-left:4px solid #FF9800;padding:12px 15px;margin:0 0 15px 0;border-radius:8px;font-size:13px;color:#555;line-height:1.5;">
-                            <strong style="color:#E65100;">📍 Hors secteur de livraison :</strong>
-                            Bois d'Olive, Ligne Paradis les Hauts, Mont-Vert (haut et bas), Condé 400 et Ligne des Bambous.
-                            <br>Si vous habitez l'un de ces quartiers, merci de choisir « À emporter ».
-                        </div>
-
-                        <div class="form-group">
-                            <label for="birthdate">Date de naissance</label>
-                            <input type="date" id="birthdate" name="birthdate">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="comments">Commentaire (optionnel)</label>
-                            <textarea id="comments" name="comments" rows="3" placeholder="Instructions spéciales, digicode, étage..."></textarea>
-                        </div>
-                    </form>
-
-                    <div class="checkout-actions">
-                        <button class="btn btn-secondary" onclick="goToStep(1)">Retour</button>
-                        <button class="btn btn-primary" onclick="goToStep(3)">Continuer</button>
-                    </div>
-                </div>
-
-                <!-- Étape 3: Récapitulatif -->
-                <div class="checkout-step" id="step3">
-                    <h4>Récapitulatif de la commande</h4>
-                    
-                    <div class="order-summary">
-                        <div class="summary-section">
-                            <h5><i class="fas fa-user"></i> Informations client</h5>
-                            <div id="summaryCustomer"></div>
-                        </div>
-
-                        <div class="summary-section">
-                            <h5><i class="fas fa-shopping-cart"></i> Votre commande</h5>
-                            <div id="summaryItems"></div>
-                        </div>
-
-                        <div class="summary-section">
-                            <h5><i class="fas fa-credit-card"></i> Total à payer</h5>
-                            <div class="summary-total">
-                                <div class="summary-row">
-                                    <span>Sous-total</span>
-                                    <span id="summarySubtotal">0.00€</span>
-                                </div>
-                                <div class="summary-row">
-                                    <span>Frais de livraison</span>
-                                    <span id="summaryDelivery">0.00€</span>
-                                </div>
-                                <div class="summary-row promo-discount" id="summaryPromoDiscountRow" style="display: none;">
-                                    <span><i class="fas fa-tag"></i> Code promo (LIV10)</span>
-                                    <span id="summaryPromoDiscountAmount" style="color: #28a745;">-2.00€</span>
-                                </div>
-                                <div class="summary-row total">
-                                    <span>Total</span>
-                                    <span id="summaryTotal">0.00€</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="checkout-actions">
-                        <button class="btn btn-secondary" onclick="goToStep(2)">Retour</button>
-                        <button id="submit-order-btn" class="btn btn-primary" onclick="submitOrder()">
-                            <i class="fas fa-check"></i> Confirmer la commande
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL CONFIRMATION -->
-    <div class="modal" id="confirmationModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3>Commande confirmée !</h3>
-            </div>
-            <div class="modal-body text-center">
-                <div class="success-icon">
-                    <i class="fas fa-check-circle"></i>
-                </div>
-                <h4>Merci pour votre commande !</h4>
-                <p id="confirmationMessage">Votre commande a été enregistrée avec succès.</p>
-                <p class="confirmation-details">
-                    Numéro de commande: <strong id="orderNumber"></strong><br>
-                    Temps estimé: <strong id="estimatedTime"></strong>
-                </p>
-                <p id="confirmationCallNotice" style="display: none; background: #fff3cd; border: 2px solid #ffc107; border-radius: 8px; padding: 12px; margin-top: 15px; color: #856404; font-size: 14px;">
-                    📞 <strong>Nous allons vous appeler pour confirmer votre commande.</strong><br>
-                    Comptez un minimum d'1h d'attente, variable selon les commandes en cours.
-                </p>
-            </div>
-            <div class="modal-footer">
-                <button class="btn btn-primary" onclick="closeConfirmationModal()">Fermer</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- EmailJS SDK -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    
-    <!-- Config & Scripts -->
-    <script src="config.js?v=20251125"></script>
-    <script src="data.js?v=20261109a"></script>
-    <script src="emailjs-config.js?v=20251125"></script>
-    <script src="script.js?v=20261109b"></script>
-    <!-- Bouton carte PDF (en bas à droite) -->
-    <a href="img/carte-pizza-club-2026.pdf" download="Carte_PizzaClub_2026.pdf"
-       class="pdf-float" aria-label="Télécharger la carte 2026 en PDF" title="Télécharger la carte 2026 en PDF">
-        <i class="fas fa-file-pdf"></i><span>Carte PDF</span>
-    </a>
-
+   </div>
+   <p class="note"><strong>Un doute sur votre secteur&nbsp;?</strong> Appelez-nous avant de commander, on vous confirme si nous livrons chez vous.</p>
+   <div class="acts">
+    <a href="/commander" class="btn btn-red"><i class="fas fa-pizza-slice"></i> Commander</a>
+    <a href="livraison.html" class="btn btn-ghost" style="border-color:var(--red);color:var(--red)"><i class="fas fa-circle-info"></i> Toutes les infos livraison</a>
+    <a href="tel:0262668230" class="btn btn-ghost" style="border-color:#2e7d32;color:#2e7d32"><i class="fas fa-phone"></i> 02 62 66 82 30</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="carte">
+ <div class="wrap menu-cta">
+  <img src="img/vitrine/AR5A9040.jpg" alt="Nos buns et rolls" loading="lazy">
+  <div>
+   <span class="eyebrow" style="text-align:left">Notre carte</span>
+   <h2 class="title" style="text-align:left">Il y en a pour tous les appétits</h2>
+   <ul>
+    <li><i class="fas fa-pizza-slice"></i>Pizzas classiques, créoles, de la mer, végétariennes, enfants</li>
+    <li><i class="fas fa-bowl-food"></i>Pâtes, salades et desserts maison</li>
+    <li><i class="fas fa-burger"></i>Buns, rolls et sandwichs</li>
+    <li><i class="fas fa-sun"></i>Formules midi et promos du soir</li>
+   </ul>
+   <div class="btns">
+    <a href="/commander" class="btn btn-red"><i class="fas fa-pizza-slice"></i> Commander</a>
+    <a href="img/carte-pizza-club-2026.pdf" target="_blank" rel="noopener" class="btn btn-ghost" style="border-color:var(--red);color:var(--red)"><i class="fas fa-file-pdf"></i> Carte PDF</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="cream" id="contact">
+ <div class="wrap">
+  <span class="eyebrow">Nous trouver</span>
+  <h2 class="title">Nous vous attendons&nbsp;!</h2>
+  <p class="sub">Passez nous voir, appelez-nous ou écrivez-nous sur Facebook et WhatsApp.</p>
+  <div class="contact-grid">
+   <div class="info"><div class="ic"><i class="fas fa-location-dot"></i></div><h3>Adresse</h3>
+    <p><strong>43 Rue du Four à Chaux</strong><br>97410 Saint-Pierre<br>La Réunion</p>
+    <a class="btn btn-red" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=43+Rue+du+Four+à+Chaux+97410+St+Pierre+Réunion"><i class="fas fa-diamond-turn-right"></i> Itinéraire</a></div>
+   <div class="info"><div class="ic"><i class="fas fa-phone"></i></div><h3>Contact</h3>
+    <p><a href="tel:0262668230"><strong>📞 02 62 66 82 30</strong></a><br>
+    <a href="mailto:contact@pizzaclub.re">📧 contact@pizzaclub.re</a><br>
+    <a href="https://wa.me/262692620062?text=Bonjour%20Pizza%20Club%20!%20" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></p>
+    <a class="btn btn-red" target="_blank" rel="noopener" href="https://www.facebook.com/pizzaclub974"><i class="fab fa-facebook"></i> Facebook</a></div>
+   <div class="info"><div class="ic"><i class="fas fa-clock"></i></div><h3>Horaires</h3>
+    <div class="hrs">
+     <p><strong>Mardi – Jeudi</strong><br>11h00 - 14h00 • 18h00 - 21h00</p>
+     <p><strong>Vendredi et Samedi</strong><br>11h00 - 14h00 • 18h00 - 22h00</p>
+     <p><strong>Dimanche</strong><br>18h00 - 21h00</p>
+     <p style="color:#c62828"><strong>Lundi : fermé</strong></p>
+    </div></div>
+  </div>
+  <div class="map">
+   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3748.8!2d55.478!3d-21.338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2184556!2s43+Rue+du+Four+%C3%A0+Chaux%2C+97410+Saint-Pierre%2C+La+R%C3%A9union!5e0!3m2!1sfr!2sfr!4v1234567890" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Plan d'accès Pizza Club"></iframe>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap">
+  <h2>Une petite faim&nbsp;?</h2>
+  <p>Commandez sur notre borne en ligne, en livraison ou à emporter. Réglez au retrait ou à la livraison.</p>
+  <a href="/commander" class="btn btn-white btn-lg"><i class="fas fa-pizza-slice"></i> Commander maintenant</a>
+ </div>
+</section>
+
+<footer class="foot">
+ <div class="wrap">
+  <div class="cols">
+   <div><h3>PIZZA CLUB</h3><p>Pizzeria artisanale à Saint-Pierre depuis 7 ans.</p>
+    <p style="margin-top:.8rem">📍 43 Rue du Four à Chaux<br>97410 St Pierre, La Réunion</p>
+    <div class="soc"><a href="https://www.facebook.com/pizzaclub974" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a><a href="https://instagram.com/pizzaclub974" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a></div></div>
+   <div><h4>Liens rapides</h4><ul><li><a href="/commander">Commander</a></li><li><a href="img/carte-pizza-club-2026.pdf" target="_blank" rel="noopener">Carte PDF</a></li><li><a href="livraison.html">Livraison</a></li><li><a href="#contact">Contact</a></li></ul></div>
+   <div><h4>Informations</h4><ul><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="cgv.html">CGV</a></li><li><a href="confidentialite.html">Politique de confidentialité</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="tel:0262668230">📞 02 62 66 82 30</a></li><li><a href="https://wa.me/262692620062?text=Bonjour%20Pizza%20Club%20!%20" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li><li><a href="mailto:contact@pizzaclub.re">📧 contact@pizzaclub.re</a></li></ul></div>
+  </div>
+  <div class="bottom">&copy; 2026 Pizza Club. Tous droits réservés.</div>
+ </div>
+</footer>
+
+<a href="img/carte-pizza-club-2026.pdf" target="_blank" rel="noopener" class="pdf-float" aria-label="Carte en PDF" title="Télécharger la carte en PDF"><i class="fas fa-file-pdf"></i><span>Carte PDF</span></a>
+<a href="/commander" class="btn btn-red cmd-float"><i class="fas fa-pizza-slice"></i> Commander</a>
+
+<script>
+ const b=document.getElementById('burger'),m=document.getElementById('menu');
+ b.addEventListener('click',()=>m.classList.toggle('open'));
+ m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>m.classList.remove('open')));
+</script>
 </body>
 </html>
